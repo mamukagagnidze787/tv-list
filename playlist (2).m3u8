@@ -3368,6 +3368,12 @@ https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 http://195.26.83.96:7029/play/a006
 #EXTINF:-1 group-title="Региональные",Москва 24
 http://player.smotrim.ru/iframe/stream/live_id/efab3cbe-a29c-45f0-9596-5cb4f1ce7fbe.m3u8
+#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",უკომპლექსო ქართულად / Trainwreck/აშშ/2015
+https://www.dropbox.com/scl/fi/b8pr2euo5b7x325ligvvv/_-Trainwreck-2015-536p.mp4?rlkey=nvdkuw81atjoi1cx3tan6sfoa&st=kwkwsept&dl=1
+#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",გადამზიდი-4/usa
+https://www.dropbox.com/scl/fi/2ob5jfizlj2ip0do3zodb/4.mp4?rlkey=rcnznmohavvzzm3ecvprdi01f&st=xlvxyd7h&dl=1
+#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",პროფესიონალი
+https://www.dropbox.com/scl/fi/y9t5u9f3mrubusdxm5eqm/2024-2024-Filmebi-qartulad-480P.mp4?rlkey=q33vzvrmx9mvxa0yibaqwz5gi&st=4xf6amiu&dl=1
 #EXTINF:-1 group-title="☦️ლიმონარი-მართლმადიდებლური ვიდეოები", მეუდაბნოე მამათა ცხოვრება
 https://www.dropbox.com/scl/fi/178h8jqmd179eoi6m6f11/.mp4?rlkey=jh443mk0p5xtz49mgpntn7z5p&st=ovb3bcxm&dl=1
 #EXTINF:-1 group-title="☦️ლიმონარი-მართლმადიდებლური ვიდეოები",ნათლისღება/წყლის კურთხევა/
@@ -5426,9 +5432,4 @@ https://www.dropbox.com/scl/fi/x15ywgoabooxol82n1qlm/Vaan_Dusha_lesa-49072_-anwa
 https://www.dropbox.com/scl/fi/gw1es562xlooktlydu609/Angel_i_negodyaj-48938_-anwap.org.mp4?rlkey=363ei7tiotamm9dcqckhlb5hm&st=dghzn5db&dl=1
 #EXTINF:-1 group-title="приключения",На краю Оук-стрит/აშშ/2026
 https://www.dropbox.com/scl/fi/m3z1rc0lraxj9nnk3hb1w/Na_krayu_Ouk-strit-48596_-anwap.org.mp4?rlkey=72soo8c6c7k23hdqhhk12k0df&st=lycg24hh&dl=1
-#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",უკომპლექსო ქართულად / Trainwreck/აშშ/2015
-https://www.dropbox.com/scl/fi/b8pr2euo5b7x325ligvvv/_-Trainwreck-2015-536p.mp4?rlkey=nvdkuw81atjoi1cx3tan6sfoa&st=kwkwsept&dl=1
-#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",გადამზიდი-4/usa
-https://www.dropbox.com/scl/fi/2ob5jfizlj2ip0do3zodb/4.mp4?rlkey=rcnznmohavvzzm3ecvprdi01f&st=xlvxyd7h&dl=1
-#EXTINF:-1 group-title="ქართულად ნათარგმნი ფილმები",პროფესიონალი
-https://www.dropbox.com/scl/fi/y9t5u9f3mrubusdxm5eqm/2024-2024-Filmebi-qartulad-480P.mp4?rlkey=q33vzvrmx9mvxa0yibaqwz5gi&st=4xf6amiu&dl=1
+
