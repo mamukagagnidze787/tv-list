@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epg.vivamax.pro/epg.xml.gz"
+#EXTM3U url-tvg="https://epg.team/3.1.xml.gz"
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა", TVPirveli.ge@SD",ტვ.პირველი
 http://nue01-edge01.itdc.ge/pirvelitv/mpegts
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა", 1ტვ
