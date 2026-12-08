@@ -1,4 +1,5 @@
 #EXTM3U url-tvg="https://epg.vivamax.pro/epg.xml.gz"
+#EXTINF:-1 group-title="გადმორთე თუ გაჭედა", ტვ.პირველი
 #EXTINF:-1 catchup-days="14" catchup-type="flussonic" tvg-id="Первый HD" group-title="Федеральные" tvg-logo="http://logo.vivamax.pro/logo/pervikanal.png",Первый канал
 http://stream.vivamax.pro/PerviKanal/index.m3u8?token=b0f0eba996b9
 #EXTINF:-1 group-title="JustforLaughsGags.us@SD",Just For Laughs Gags (720p)
