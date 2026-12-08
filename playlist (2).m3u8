@@ -5,8 +5,8 @@ http://nue01-edge01.itdc.ge/pirvelitv/mpegts
 http://nue01-edge01.itdc.ge/gpb/mpegts
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა", 2ტვ
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
-#EXTINF:-1 group-title="გადმორთე თუ გაჭედა", 
-
+#EXTINF:-1 group-title="გადმორთე თუ გაჭედა", აფსუა.ტვ
+https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა",
 
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა",
