@@ -25,8 +25,8 @@ https://stream.sstv.ge/live/sstv/playlist.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა",RioniTV.ge@SD",Rioni TV
 https://video.rionitv.com/hls/live/rioni.m3u8
-#EXTINF:-1 group-title="გადმორთე თუ გაჭედა",
-
+#EXTINF:-1 group-title="გადმორთე თუ გაჭედა",euronewsgeorgia
+http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
 #EXTINF:-1 group-title="გადმორთე თუ გაჭედა",
 
 #EXTINF:-1 catchup-days="14" catchup-type="flussonic" tvg-id="Первый HD" group-title="Федеральные" tvg-logo="http://logo.vivamax.pro/logo/pervikanal.png",Первый канал
