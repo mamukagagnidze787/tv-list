@@ -5740,4 +5740,795 @@ https://live.uspeh.my/9080/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 https://live.uspeh.my/9071/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9084/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3", Kernel TV Счастливого нового года HD
 https://live.uspeh.my/9084/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/7/9/1980579.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",97 минут (2023)
+https://o7.anwap.be/ohls/_TrbUmOD92edULHHmNOJvA/1745361430/97_minut-38543_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/4/3/786343.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",А вот и Полли (2004)
+https://ashdi.vip/video21/1/films/along_came_polly_2004_2xukreng_sub.eng_bdrip_1080p_hurtom_57658/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://i120.fastpic.org/big/2022/1008/7a/1b6457c8adcc6ae396a07b8567a83f7a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Андрон - Чёрный лабиринт (2015)
+https://o2.anwap.be/ohls/j3Tvv0MXxIQzMVbvKefEFg/1745365210/Andron__CHyornyj_labirint-15527_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/4/2/276442.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Аферисты Дик и Джейн (2006)
+https://ashdi.vip/video21/1/films/fun_with_dick_and_jane_2005_amzn_webdl_1080p_ukr_eng_hurtom_124290/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://static.hdrezka.ac/i/2016/7/6/y6648514a057ejj43n22c.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",В былые времена (2016)
+https://o1.anwap.be/ohls/zB6r4JpeIbJGYj_9BPcF6Q/1745365278/V_bylyee_vremena-15582_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/60/155f0def2bee36950d3b6ac426bf8d.jpg" $ExtFilter="StarGold",Все ще Еліс (2014)
+https://ashdi.vip/video21/1/films/still_alice_2014_bdrip_1080p_h.265_ukr_eng_hurtom_111733/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/0/0f/Glengarry_Glen_Ross.jpg/211px-Glengarry_Glen_Ross.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Гленгарри Глен Росс (Американцы) (1992)
+https://ashdi.vip/video21/1/films/glengarry_glen_ross_1992_bdrip_1080p_h.265_hurtom_117759/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/5/8/146658.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Готова на всё (1993)
+https://ashdi.vip/video21/1/films/malice_1993_bdremux_1080p_ukr_eng_hurtom_56677/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/f/fb/Suburban_Girl.jpg/250px-Suburban_Girl.jpg" $ExtFilter="StarGold",Девушка из пригорода (2007)
+https://o9.anwap.be/ohls/2gSc8ZZG1MRWIveEjqyC4Q/1745366759/Devushka_iz_prigoroda-4074_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://lamafilm.club/wp-content/uploads/2016/09/devuhka-moego-lu4hego-druga.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Девушка моего лучшего друга (2008)
+https://ashdi.vip/video21/1/new/my_best_friends_girl_2008_ukreng_bdrip_720p_hurtom_16391/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/56/83c2eea9e9cf5c031d5138d030d592.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Дьявол и Дэниэл Уэбстер (2007)
+https://ashdi.vip/video21/1/films/the_devil_and_daniel_webster_2004_ukr.enterfilm_eng_dts_5.1_sub_bdrip_1080p_hurtom_by_urij546724_65887/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/87/f34007b9df7a9e964deff4de75953f.webp" $ExtFilter="StarGold",Ділова жінка (1988)
+https://ashdi.vip/video21/1/films/working_girl_1988_bdrip_1080p_73361/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/f7/0325795f4c591c17c8e4fbb6a2051a.webp" $ExtFilter="StarGold",Елізабеттаун (2005)
+https://ashdi.vip/video21/1/new/elizabethtown_2005_amazon_webdl_1080p_2xukr.eng_sub.eng_hurtom_18138/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/86/4791d6fd562e4b851f938bbf954346.webp" $ExtFilter="StarGold",Жасмин (2013)
+https://ashdi.vip/video21/1/new/blue_jasmine_2013_bdrip_1080p_18727/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/9/2/250792.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Замужем за мафией (1988)
+https://ashdi.vip/video21/1/films/married_to_the_mob_1988_2xukreng_bdripavc_hurtom_100226/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/96/The_Cat_in_the_Hat.jpg/202px-The_Cat_in_the_Hat.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кот (2003)
+https://ashdi.vip/video21/2/films/the_cat_in_the_hat_2003_bdrip_720p_2xukr.eng_hurtom_139142/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinogo.bet/uploads/posts/2024-08/1723904953-kresent-siti.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кресент-Сити (2024)
+https://o9.anwap.be/ohls/6N_l2c1nkQdswD-i9l0RKg/1734242252/Kresent-Siti-44221_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-QxhDZBPWj5RmbXKj7a8WoxTA8m15iFv88g&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ламборгини (2020)
+https://o3.anwap.be/ohls/6Br4cWldPg5SRK0iyx0Qxw/1745365614/Lamborgini_CHelovek-legenda-36131_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/1/2/359012.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ложное искушение (2006)
+https://ashdi.vip/video21/1/films/the_good_shepherds_2006_bdremux_1080p_ukr_eng_hurtom_63035/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://images2.imgbox.com/4b/49/pzVhdCtw_o.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Майами Блюз (1990)
+https://ashdi.vip/video21/2/new/miami_blues_1990_2xukr.ac3_2.0eng_bdrip_hqclub__hurtom_150990/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="http://kinozal.tv/i/poster/1/3/421313.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Меркурий в опасности (1998)
+https://ashdi.vip/video21/1/new/mercury_rising_1998_bdrip_1080p_h.265_ukr_eng_hurtom_17924/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/3d/Mission_Impossible_%E2%80%94_Rogue_Nation.jpg/250px-Mission_Impossible_%E2%80%94_Rogue_Nation.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="Kinozal",Миссия невыполнима-5: Племя изгоев (2015)
+https://o1.anwap.be/ohls/yKThQTIm4KEnyDRzEPjFJA/1745367542/Missiya_nevypolnima_Plemya_izgoev-13935_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/96/Постер_фильма_«Миссия_невыполнима_Последствия».jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Миссия невыполнима-6: Последствия (2018)
+https://o3.anwap.be/ohls/1sK8xw5-Qifl0OYmcIRR6A/1745366879/Missiya_nevypolnima_Posledstviya-20048_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/1d/My_Sister%27s_Keeper_poster.jpg" $ExtFilter="StarGold",Мой ангел-хранитель (2009)
+https://o1.anwap.be/ohls/gzodUBLPz8uNOSx1n9-1Fw/1745367828/Moj_angel-hranitelq-12797_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/72/The_Edge_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",На грани (1997)
+https://ashdi.vip/video21/1/new3/the_edge_15027/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/77/Running_with_Scissors.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",На острой грани (Бег с ножницами) (2006)
+https://o1.anwap.be/ohls/Q-Jx-uD_P6A0WYoygZzOew/1745366987/Na_ostroj_grani-12452_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uaserials.pro/posters/1989.webp" $ExtFilter="StarGold",Народження зірки (2018)
+https://ashdi.vip/video21/2/films/narodzhennya_zrki_561/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-8FUcKh858TTXfJtu4J2BjM3jS_6pjsl1MQ&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Неидеальное убийство (2017)
+https://ashdi.vip/video21/1/new4/sirotskyi_brooklyn_2019_webdlrip_sub.ukr._4213/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/9/5/534695.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ноттинг Хилл (1999)
+https://ashdi.vip/video21/1/films/notng_xll__notn_gll__notting_hill_1999_3xukreng_sub.ukreng_bdrip_1080p_hurtom_115417/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/a7/9b16b313aa300be53fd55293f6c15e.webp" $ExtFilter="StarGold",Оборонець (2015)
+https://ashdi.vip/video21/1/new3/concussion_2015_bdrip_1080p_h.265_eng_hurtom_14133/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://i120.fastpic.org/big/2022/1009/3b/f59c679f0ea07701c9097f120978f53b.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Общественная библиотека (2018)
+https://o3.anwap.be/ohls/mMAaEhuBxD7BTKd-s9gp3A/1745365749/Obwestvennaya_biblioteka-22666_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/b/bf/The_Hunt_for_Red_October_movie_poster.JPG/197px-The_Hunt_for_Red_October_movie_poster.JPG" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Охота за «Красным Октябрем» (1990)
+https://ashdi.vip/video21/1/films/the_hunt_for_red_october_1990_bdrip_1080p_h.265_2xukr_eng_hurtom_65537/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://i120.fastpic.org/big/2022/1009/22/5b0e3fe4b71f4c7e3544d7e125712822.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Пленники небес (1996)
+https://ashdi.vip/video21/1/films/heavens_prisoners_1996_2xukreng_hdtvripavc_hurtom_120080/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/a1/9e96911aad6694de199ad121eda9ec.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Побег (1994)
+https://ashdi.vip/video21/1/films/the_getaway_1994_unrated_hddvdrip_1080p_h.265_ukr_eng_hurtom_125749/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/2b/d751926d46073afaabf6d8d0f623ee.webp" $ExtFilter="StarGold",Покаяння / Сповідь (1999)
+https://ashdi.vip/video21/1/films/the_confession_1999_webdlripavc_60242/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/3e/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BA%D0%B0%D0%B4%D1%80_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Последний кадр (2004)
+https://o6.anwap.be/ohls/2gCdnM5vWBMuzeAfHHWcfg/1745365858/Poslednij_kadr-32178_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://static.hdrezka.ac/i/2023/2/12/ad00723f6c35dqr67k93p.png" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Прежде чем ты узнаешь (2019)
+https://o3.anwap.be/ohls/0M8EEKYJH7TiF5ZKXDOCQQ/1745365915/Prezhde_chem_ty_uznaeshq-24151_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/e0/deb3ac0acbef983c36257cb7c6e34e.webp" $ExtFilter="StarGold",Прелюдія до поцілунку (1992)
+https://ashdi.vip/video21/1/films/prelude_to_a_kiss_1992_webdl_1080p_79577/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/7/6/1052376.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Привычка жениться (1991)
+https://ashdi.vip/video21/1/films/the_marrying_man_1991_bdrip_1080p_h.265_ukr_eng_hurtom_100245/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/46/0aea7276ce74ff1ca042117064b46a.webp" $ExtFilter="StarGold",Присяжна (1996)
+https://ashdi.vip/video21/1/new/the_juror_1996_amazon_webdl_1080p_2xukr.eng_sub.eng_hurtom_21305/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/1/2/1190112.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Римские приключения (2012)
+https://ashdi.vip/video21/1/new/to_rome_with_love_2012_bdripavc_ukritahurtom_20727/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://st.kinobase.org/storage/360x534/posters/2019/07/83673ebd91fc5977353a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Родители лёгкого поведения (2019)
+https://ashdi.vip/video21/1/new4/drunk_parents_2018_bdremux_1080p_ukrenghurtom_8409/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/1/1/1015511.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Рок на века (2012)
+https://ashdi.vip/video21/1/new3/tmnt_s6/rock_of_ages_2012_bdremux_1080p_39376/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/1/1/999811.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Семейка Тененбаум (2002)
+https://ashdi.vip/video21/1/films/3._the_royal_tenenbaums_2001_the_criterion_collection_bdrip_1080p_h.265_2xukr_eng_hurtom_62082/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e3/Motherless_Brooklyn_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Сиротский Бруклин (2019)
+https://ashdi.vip/video18/1/new4/motherless_brooklyn_2019_bdrip_1080p_ukr_eng_video_hurtom_6816/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uaserial.top/images/serials/64/646763f2a3b8b475923640.webp" $ExtFilter="StarGold",Тар (2022)
+https://ashdi.vip/video21/1/films/tar.2022.1080p.bluray.x264.dtsfgt_1_90275/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://lamafilm.club/wp-content/uploads/2024/03/4472721.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Торнадо (Суперсмерч) (2023)
+https://o7.anwap.be/ohls/HEAyfKSvGal1wduiGGr8bw/1745366127/Supersmerch-37645_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRLb0jiRwBLFpzKurVDbEWYYUxflw54MEjhQ&s" $ExtFilter="StarGold",Тропой войны (2002)
+https://o9.anwap.be/ohls/ovVEIecJcBNY7HkzS6NaLg/1745362530/Tropoj_vojny-44035_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinogo.online/uploads/posts/2021-02/1614387812-1128858388.jpg" $ExtFilter="StarGold",Частная жизнь современной женщины (2017)
+https://o5.anwap.be/ohls/GEYTjBzTbQPE4G1rvPo_kQ/1745366815/CHastnaya_zhiznq_sovremennoj_zhenwiny-27618_(anwap.org).m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://images2.imgbox.com/2c/47/lVS2F45k_o.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold" is-favorite="1",Четвертак (1995)
+https://ashdi.vip/video21/1/new/two.bits.1995.ua.dvo.11_173096/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://kinozal.tv/i/poster/8/4/1665084.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Чёрный клановец (2018)
+https://ashdi.vip/video21/1/films/blackkklansman_2018_ukreng_bdripavc_hurtom_57375/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Алек Болдуин" tvg-logo="https://uakino.me/uploads/mini/poster/72/0dfa495e4cf89158f4e7a29d770a13.webp" $ExtFilter="StarGold",Як все заплутано (2009)
+https://ashdi.vip/video21/1/new3/its_complicated_2009_ukreng_bdrip_1080p_hurtom_14003/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/c5/4ff9d1d995e27a9a0b3ea0dbd6c1c5.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Блеф (1976)
+https://ashdi.vip/video21/1/new/bluff_storia_di_truffe_e_di_imbroglioni_1976_remastered_bdrip_1080p_h.265_2xukr_ita_hurtom_19960/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/73/4e288c9eeee2003a7efbb8d69a2128.webp" $ExtFilter="StarGold",Буркотун (1986)
+https://ashdi.vip/video21/1/films/il_burbero_1986_bdrip_1080p_remastered_2xukrita__sub_ita_hurtom_60648/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/cc/51e49ebc9257deea91b33f49476457.webp" $ExtFilter="StarGold",Бінго-Бонго (1982)
+https://ashdi.vip/video21/1/films/bingo_bongo_1982_bdrip_1080p_71965/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/5/5e/Paparazzi_Celentano.jpg/211px-Paparazzi_Celentano.jpg" $ExtFilter="StarGold",Невезучий папарацци (1977)
+https://o8.anwap.be/ohls/se3lEmciLZiInYurXuaVJg/1745369947/Nevezuchij_paparacci-40644_(anwap.org).m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/83/b5b0eda26a072145bc7563bff9d8c7.webp" $ExtFilter="StarGold",Оксамитові ручки (1979)
+https://ashdi.vip/video21/1/new/mani_di_velluto_1979_bdrip_1080p_remastered_ukrita__sub_ita_hurtom_20798/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/9f/%D0%9E%D0%BD_%D1%85%D1%83%D0%B6%D0%B5_%D0%BC%D0%B5%D0%BD%D1%8F.jpg" $ExtFilter="StarGold",Он хуже меня (1985)
+https://o1.anwap.be/ohls/sfV3-H_Gp4pyIrWsbz_t3A/1745370040/On_huzhe_menya-8709_(anwap.org).m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/0e/Segni_particolari_bellissimo.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Особые приметы: красавчик (1983)
+https://o2.anwap.be/ohls/LX3A6z1jox-ohmhAU2lKPQ/1745310847/Osobyee_primety_krasavchik-8708_(anwap.org).m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/42/d5ce17c411a5456bb729743e81e392.webp" $ExtFilter="StarGold",Ругантіно (1973)
+https://ashdi.vip/video21/1/films/rugantino_1973_webdl_1080p_ukrita_sub_itaeng_hurtom_79570/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uaserial.top/images/serials/64/6476004e8ac96909339169.webp" $ExtFilter="StarGold",Солодке життя (1960)
+https://ashdi.vip/video21/1/films/la_dolce_vita_1960_ukrita_bdripavc_hurtom_59851/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/35/ca08297ed093c9b2df69ab05516b9c.webp" $ExtFilter="StarGold",Сінг-Сінг (1983)
+https://ashdi.vip/video21/1/films/sing_sing_1983_bdripavc_2xukr_ita_hurtom_50815/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uaserial.top/images/serials/66/66bdb8679a8ed971755550.webp" $ExtFilter="StarGold",Туз / Ас (1981)
+https://ashdi.vip/video21/2/films/asso_1981_bdrip_1080p_remastered_3xukrita__sub_ita_hurtom_137329/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://io.gidonline.fun/imgs/1/374.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Укрощение строптивого (1980)
+https://o5.anwap.be/ohls/CKggtXQ5TJOeiZD55MMwJA/1735682209/Ukrowenie_stroptivogo-4597_(anwap.org).m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/61/9356b03215dc37c3616f87ffcb78ec.webp" $ExtFilter="StarGold",Французька вулиця (1977)
+https://ashdi.vip/video21/2/films/laltra_meta_del_cielo_1977_ukr_satrip_hurtom_142685/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/fe/f19eb86a82f854fab40b15aa64a8bf.webp" $ExtFilter="StarGold",Шалено закоханий (1981)
+https://ashdi.vip/video21/1/new3/innamorato_pazzo_1981_bdrip_1080p_remastered_ukrita__sub_ita_hurtom_14538/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адриано Челентано" tvg-logo="https://uakino.me/uploads/mini/poster/47/f8c0243f18d921b00a47787f1b6a85.webp" $ExtFilter="StarGold",Історія кохання і кинджала (1971)
+https://ashdi.vip/video21/1/films/er_piu_storia_damore_e_di_coltello_1971_webdl_1080p_ukrita_sub_itaeng_hurtom_79610/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/4/2/1788042.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Айван - единственный и неповторимый (2020)
+https://o4.anwap.be/ohls/LqXdeqyRe2k60a41D3XWRw/1745456137/Ajvan_edinstvennyj_i_nepovtorimyj-26990_(anwap.org).m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/4/45/Alexander_poster.JPG" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Александр (2004)
+https://ashdi.vip/video22/1/new4/alexander_2004_open_matte_webdlripavc_3xukr_eng_hurtom_11596/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://i115.fastpic.org/big/2021/0713/38/12b7b3221ac146b2c50c9684d31cdd38.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Беовульф (2007)
+https://ashdi.vip/video22/2/films/beowulf_2007_directors_cut_bdrip_1080p_h.265_ukr_eng_hurtom_154066/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/poster/17/54f56cbb81b1df6ba2cbefc063098d.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Біля моря (2015)
+https://ashdi.vip/video19/1/films/by.the.sea.2015.bdremux.1080p_94006/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/poster/73/81808b00ce8f61e1b1f633eae2566a.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вдаючи Бога / Зображуючи Бога (1997)
+https://ashdi.vip/video19/1/films/playing.god.1997.bdremux.1080p.ukr.eng.sub.eng_73367/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/2/3/1888223.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вечные (2021)
+https://kinoleha.net/load/vechnye?original
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/0/3/518203.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Власть страха (2000)
+https://ashdi.vip/video22/1/new/the_bone_collector_1999_2xukr_eng_sub._eng_webdl_1080p_hurtom_16164/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/6/6/1210266.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Джиа (1998)
+https://ashdi.vip/video22/2/films/gia_1998_unrated_bdremux_1080p_135700/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/9/7/364397.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Её сердце (2007)
+https://ashdi.vip/video19/1/films/a_mighty_heart_2007_bdrip_1080p_ukreng_hurtom_103318/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/e/e6/Life_or_Something_Like_It.jpg/208px-Life_or_Something_Like_It.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Жизнь или Что-то вроде того (2002)
+https://ashdi.vip/video22/1/films/life_or_something_like_it_2002_webdl_720p_124160/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/18/Beyond_Borders.jpg/202px-Beyond_Borders.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",За гранью (2003)
+https://ashdi.vip/video22/1/new/beyond_borders_2003_bdrip_1080p_16753/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/8/8b/Taking_Lives.jpg/211px-Taking_Lives.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Забирая жизни (2004)
+https://ashdi.vip/video22/1/new4/taking_lives_2004_3xukr_eng_sub._eng_bdrip_1080p_hurtom_4664/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/71/f217adc795c6046d92c943a6df7746.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кіборг 2 (1993)
+https://ashdi.vip/video19/1/films/cyborg_2_1993_webdlripavc_63834/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/98/Lara_Croft_film.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Лара Крофт: Расхитительница гробниц (2001)
+https://ashdi.vip/video22/2/films/rozkradachka_grobnicz_1057/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="http://lostpix.com/img/2022-02/13/z3db715deknudcnyfdj4ktzlh.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Лара Крофт: Расхитительница гробниц-2 (Колыбель жизни) (2003)
+https://ashdi.vip/video22/2/films/rozkradachka_grobnicz_2_1058/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://static.hdrezka.ac/i/2014/12/19/f856771d690afni43h10g.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Лихорадка (2003)
+https://o3.anwap.be/ohls/xItFfLEGEPOabX8V2GO2Ug/1745456315/Lihoradka-36564_(anwap.org).m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/1/2/359012.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ложное искушение (2006)
+https://ashdi.vip/video22/1/films/the_good_shepherds_2006_bdremux_1080p_ukr_eng_hurtom_63035/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uaserial.top/images/serials/67/6767201398c5c889269777.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Марія (2024)
+https://ashdi.vip/video22/1/new/maria.2024.ua.dub.cinemaker_159238/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/d2/Mr_and_mrs_smith_box_s.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мистер и миссис Смит (2005)
+https://ashdi.vip/video22/2/new4/mster__mss_smt_3588/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/4/4f/Sky_captain.jpg/203px-Sky_captain.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Небесный капитан и мир будущего (2004)
+https://ashdi.vip/video22/1/films/sky_captain_and_the_world_of_tomorrow_2004_bdremux_1080p_ukreng__sub_eng_hurtom_104213/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/dd/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%9E%D1%81%D0%BE%D0%B1%D0%BE_%D0%BE%D0%BF%D0%B0%D1%81%D0%B5%D0%BD.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Особо опасен (2008)
+https://ashdi.vip/video22/1/films/osoblivo_nebezpechnij_1684/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/99/ComeAway.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Питер Пэн и Алиса в стране чудес / Уходи (2020)
+https://ashdi.vip/video22/1/new3/come_away_2020_bdrip_1080p_ukr_eng_hurtom_40694/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/26/3d9aa68cbef7dd05a91418312b5bcb.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Подмена (2009)
+https://ashdi.vip/video19/1/films/changeling_2008_bdrip_1080p_h.265_2xukr_eng_hurtom_64862/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://static.hdrezka.ac/i/2015/5/11/na5ec9b669334wr30v57j.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Превратности любви (1998)
+https://ashdi.vip/video22/1/films/playing.by.heart.1998.1080p.bdrip.ukr.eng.sub.eng_71052/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://kinozal.tv/i/poster/1/1/165511.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Прерванная жизнь (1999)
+https://ashdi.vip/video22/1/new/girl_interrupted_1999_hdtvrip_1080i_ukr_eng_hurtom_17309/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/bf/f3cfb82d2fa2dff3dc45b161814e55.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Соблазн (2001)
+https://ashdi.vip/video19/1/new/original_sin_2001_bdrip_1080p_2xukr_eng_hurtom_19467/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/e3/1cf7e9a417eec41993c9baaa82d2bb.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Солт (2010)
+https://ashdi.vip/video19/1/films/solt_1732/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/a5/a51474bbb3b3eb54836fdfe272fe93.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Турист (2011)
+https://ashdi.vip/video19/1/new3/the_tourist_2010_bdrip_1080p_3xukr_enghurtom_14196/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/83/edd74c8c2a21fbe55357dca82b0b63.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ті хто бажають моєї смерті (2021)
+https://ashdi.vip/video19/1/films/those_who_wish_me_dead_2021_webdl_2160p_ukr_eng_hurtom_45533/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/20/862c074b237232134daedc956f097e.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Угнать за 60 секунд (2000)
+https://ashdi.vip/video19/1/serials/deadly_intelligence_s01/gone_in_sixty_seconds_2000_bdrip_1080p_h.265_ukr_eng_hurtom_14216/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/bd/e21af4090a49dbb4a6ce81df5d098a.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Хакеры (1995)
+https://ashdi.vip/video19/1/new/hackers_1995_bdrip_rm_1080p_h.265_3xukr_eng_20181/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/47/b78ac128bd67b00b58c2a54a1e5e82.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Чаклунка (2014)
+https://ashdi.vip/video19/1/films/chaklunka_575/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Анджелина Джоли" tvg-logo="https://uakino.me/uploads/mini/mainpics/d7/ef15b1de9acf25c69ec8378fa48748.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Чаклунка: Повелителька темряви (2019)
+https://ashdi.vip/video19/1/new4/maleficent_mistress_of_evil_2019_bdrip_1080p_ukr_eng_video_hurtom_4064/hls/AamXiHaGjuRfnxH9Bw==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdEjytsg1SprBth8FGsBDT_lURIUw6aEr6rAk6uG45Vg&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Esq (2017)
+https://ashdi.vip/video17/1/new3/roman.j.israel.esq_2017_bdrip_1080p_hurtom_39096/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/fd/50bee551df9005917404bb4f111098.webp" $ExtFilter="StarGold",Багряний приплив (1995)
+https://ashdi.vip/video17/1/films/crimson_tide_1995_bdrip_1080p_h.265_2xukr_eng_hurtom_128695/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/b6/a25d5b46868687a396b0945da6e2f1.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вспоминая Титанов (2000)
+https://ashdi.vip/video17/1/films/remember_the_titans_2000_bdrip_1080p_ukrengsub_enghurtom_72967/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/ed/084be2aaebb90c8cffd2db4abcfe0b.webp" $ExtFilter="StarGold",Гладіатор ІІ (2024)
+https://ashdi.vip/video17/2/new/gladiator.ii.2024.ua.mvo.dniprofilm_157588/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/e5/96b8a8fc1dfb55ef081f313168e7ae.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Джон Кью (2002)
+https://ashdi.vip/video17/1/films/rg_dzhon_kyu_112869/hls/AamXiHaGjuRfnxH+B4o=/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/e4/ee9797e6c3b5ccb4b119d31baaac9d.webp" $ExtFilter="StarGold",Диявол у блакитній сукні (1995)
+https://ashdi.vip/video17/1/films/devil_in_a_blue_dress_1995_bdrip_1080p_69262/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/95/The_Preacher%27s_Wife_%28poster%29.jpg/202px-The_Preacher%27s_Wife_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Жена священника (1996)
+https://ashdi.vip/video17/1/films/the_preachers_wife_1996_bdremux_1080p_112855/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://i116.fastpic.org/big/2022/0207/0b/78a33a829a0d06fee040fa6caae8cb0b.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Код доступа «Кейптаун» (2012)
+https://ashdi.vip/video17/1/films/safe_house_2012_bdrip_1080p_h.265_2xukr_eng_hurtom_99500/hls/AamXiHaGjuRfnxH+B4o=/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/54/67e4c393205f3375e0f115e898e8b4.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Малколм Ікс (1992)
+https://ashdi.vip/video17/1/films/malcolm_x_1992_bdrip_1080p_84296/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uaserial.top/images/serials/64/64ad125cacef1466009335.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Маньчжурский кандидат (2004)
+https://ashdi.vip/video17/1/films/the_manchurian_candidate_2004_bdremux_1080p_62697/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uaserial.top/images/serials/65/65b667a947714704757557.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Много шума из ничего (1993)
+https://ashdi.vip/video17/1/films/much_ado_about_nothing_1993_2xukreng_sub.eng_bdrip_1080p_hurtom_115795/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/eb/5c2587c5e86b25c35d4fc354196a6a.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мужність під вогнем / Випробування вогнем (1996)
+https://ashdi.vip/video17/1/films/courage_under_fire_1996_bdrip_1080p_71969/hls/AamXiHaGjuRfnxH+B4o=/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/df/da037dccd4e92ac55bd64cf5d1b55c.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ограды (2016)
+https://ashdi.vip/video17/1/films/fences_2016_bdremux_1080p_ukr_eng_hurtom_120071/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/40/5faa5453ae1855d21451e2f4a27719.webp" $ExtFilter="StarGold",Рикошет (1991)
+https://ashdi.vip/video17/1/films/ricochet_1991_webdl_1080p_x265_hevc_63856/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/50/3fa42c20bd5a604d8d331c59b0e0d3.webp" $ExtFilter="StarGold",Стан серця (1990)
+https://ashdi.vip/video17/1/films/heart_condition_1989_webdl_720p_127654/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/28/7379629454c72837593cec5ec9a6dd.webp" $ExtFilter="StarGold",Трагедія Макбета (2021)
+https://ashdi.vip/video17/1/serials/the.tragedy.of.macbeth.2021.webrip.1080p.ukr.5.1.hdrezka.studio_51598/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/b3/7bd5ea4844e7d14e295a01e1a92bc9.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Тренировочный день (2001)
+https://ashdi.vip/video17/1/new3/roman.j.israel.esq_2017_bdrip_1080p_hurtom_39096/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Дензел Вашингтон" tvg-logo="https://uakino.me/uploads/mini/poster/64/d3c865842231d689d856167898ba19.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Филадельфия (1993)
+https://ashdi.vip/video17/1/films/philadelphia_1993_bdrip_1080p_72505/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/f5/e8847dfbbdc9c05b60edf4ffa471e7.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Відшкодування збитків (2002)
+https://ashdi.vip/video22/1/new3/collateral_damage_2002_2xukreng_sub.eng_bdrip_1080p_hurtom_40301/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTROAK-_9L4gvxkr_dnx6f6WyhsI-ldFAj2wQ&s" $ExtFilter="StarGold",Геркулес в Нью-Йорке (1969)
+https://o1.anwap.be/ohls/hmXDaxMebYQzC6qLeXhc7Q/1745472023/Gerkules_v_Nqyu-Jorke-8699_(anwap.org).m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/e2/bca9b0014cfce19d00004679bc02a2.webp" $ExtFilter="StarGold",Детсадовский полицейский (1990)
+https://ashdi.vip/video22/1/new4/kindergarten_cop_1990_2xukr_eng_sub._eng_bdrip_1080p__hurtom_4661/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/fa/e0920f3df68fb8c54713d56bbb8ffe.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Джуниор (1994)
+https://ashdi.vip/video22/1/films/junior_1994_2xukreng_subeng_bdrip_1080p_hurtom_58927/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/6d/34e174bfe3616a2b86546633c320cb.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кактус Джек / Лиходій (1979)
+https://ashdi.vip/video22/1/films/the_villain_1979_hdtv_1080p_70964/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/6f/433acc1d6cc7d39fa50fbb6b6f09e9.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Командос (1985)
+https://ashdi.vip/video22/2/films/commando.1985.directors.cut.bdrremux.1080p.dniprofilm_142619/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/29/ce072cad13cc7c3bb612aa6f1d83ea.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Красная жара (1988)
+https://ashdi.vip/video22/1/films/red_heat_1988_bdrip_1080p_71053/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uaserial.top/images/serials/65/655776d993901640952142.webp" $ExtFilter="StarGold",Лиходій (1979)
+https://ashdi.vip/video22/1/films/the_villain_1979_hdtv_1080p_70964/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/32/53d5939980b3a2c989ec8359f41b18.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Наслідки (2017)
+https://ashdi.vip/video22/1/films/aftermath_2017_bdrip_1080p_67574/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uaserial.top/images/serials/66/663b49ddc0411295584766.webp" $ExtFilter="StarGold",Нестримні (2010)
+https://ashdi.vip/video22/1/films/1._the_expendables_2010_theatrical_cut_bdrip_1080p_h.265_4xukr_eng_hurtom_76994/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uakino.me/uploads/mini/poster/38/b9243c0978f535e91debfa67d21e4f.webp" $ExtFilter="StarGold",Нестримні 3 (2014)
+https://ashdi.vip/video22/1/films/3._the_expendables_3_2014_unrated_cut_bdrip_1080p_h.265_ukr_eng_hurtom_76996/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVLQ4RaU16M-r4h5U1Q7miefBRIbRh4ZsJ1Q&s" $ExtFilter="StarGold",Неудержимые 2 (by Goblin) (2012)
+https://o1.anwap.be/ohls/kott8Xx162QZUVcB-EH7Yw/1745472197/Neuderzhimyee_2-5837_(anwap.org).m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/fe/Killing_Gunther_%28film%29.jpg" $ExtFilter="StarGold",Убить Гюнтера (2017)
+https://ashdi.vip/video22/1/films/killing_gunther_2017_ukreng_bdripavc_hurtom_43264/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Арнольд Шварценеггер" tvg-logo="https://uft.lol/wp-content/uploads/2017/08/3m_jVIDr5Ks.jpg" $ExtFilter="StarGold",Фыганатор 2: скудный день (2017)
+https://o2.anwap.be/ohls/GXqT7_ITzxLLunf0FH3IOQ/1745471985/Terminator_2_Sudnyj_denq-16729_(anwap.org).m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/b8/3ad9b769d5e43fffbe893591d41221.webp" $ExtFilter="StarGold",Ай Ті (2026)
+https://ashdi.vip/video17/1/films/i.t._2016_bdremux_1080p_ukr_eng_hurtom_110699/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/46/925e299817ffe8ace21d86b1f9fa13.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Афера Томаса Крауна (1999)
+https://ashdi.vip/video17/1/films/the.thomas.crown.affair.1999.1080p.bluray.x264lchdukrengtoloka_128413/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/63/4d8c648695908b865614d611816d7a.webp" $ExtFilter="StarGold",Газонокосар (1992)
+https://ashdi.vip/video17/1/films/the_lawnmower_man_1992_ukr_22_eng_dts_5.1_bdremux_hurtom_by_urij546724_56913/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/56/c521a2ee054e48e957f87c2e4e7de0.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Долгое падение (2014)
+https://ashdi.vip/video17/1/films/a.long.way.down.2014.bdrip.1080p.2xukr.eng.sub.eng_111723/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/af/a29ff4e46f1773881e5c9c45a5c8e8.webp" $ExtFilter="StarGold",Дріт під напругою (1992)
+https://ashdi.vip/video17/1/films/live_wire_1992_webdl_720p_115831/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhVRUN5317E3FxP0VtdvXRBC9BEpXFzE1ARQ&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Как украсть бриллиант (2014)
+https://ashdi.vip/video17/2/films/the_love_punch_2013_ukreng_sub.eng_bdrip_720p_hurtom_139147/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/20/c5c65054aac3eacad9ba9243dc6281.webp" $ExtFilter="StarGold",Кохання - це все, що тобі потрібно (2012)
+https://ashdi.vip/video17/2/new/lyubov__eto_vsyo_chto_tebe_nuzhno_150592/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/dc/634bcf9ecd85ca0cbb8737bdb4f063.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кравець з Панами (2001)
+https://ashdi.vip/video17/1/films/the_tailor_of_panama_2001_bdrip_720p_120599/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/e5/15f0dc5c2d7c926c2fb990cf063bef.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Матадор (2006)
+https://ashdi.vip/video17/1/films/the_matador_2005_bdrip_1080p_3xukr_eng_hurtom_100487/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/b9/f524e185b05029ead378f5d451deb4.webp" $ExtFilter="StarGold",Найкращий (2009)
+https://ashdi.vip/video17/1/new/the_greatest_2009_ukreng_bdrip_hurtom_156963/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uaserial.com/images/serials/67/676433c457ffb270030978.webp" $ExtFilter="StarGold",Нічна варта (1995)
+https://ashdi.vip/video17/1/new/film_nochnoj_dozor_1995_156023/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/16/fa8e9e6e29a92355670602ba012c9c.jpg" $ExtFilter="StarGold",Останній стрілець / Останній стрілок (2023)
+https://ashdi.vip/video17/2/new/the.last.rifleman.2023.1080p__uakino.club_168717/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/11/The_Misfits_Teaser_Poster.jpg" $ExtFilter="StarGold",Пограбування по-джентльменськи (2021)
+https://ashdi.vip/video17/1/films/the_misfits_2021_bdremux_1080p_ukr_eng_hurtom_54130/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/33/908ae512f16bbbaa30534fc7e32984.webp" $ExtFilter="StarGold",Потяг смерті (1993)
+https://ashdi.vip/video17/1/films/death_train_1993_bdrip_1080p_99314/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/a0/c24a112a2f2cd887b6918be29fcaa9.webp" $ExtFilter="StarGold",Після заходу сонця (2004)
+https://ashdi.vip/video17/1/films/after_the_sunset_2004_bdrip_1080p_h.265_2xukr_eng_hurtom_95388/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/6d/8600968ff8ba636878621bcef1d812.webp" $ExtFilter="StarGold",Робінзон Крузо (1997)
+https://ashdi.vip/video17/1/new/robinson_crusoe_1997_webdl_1080p_58019/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Пирс Броснан" tvg-logo="https://uakino.me/uploads/mini/poster/62/c0d80594c963a150f4b8fbc2fce921.webp" $ExtFilter="StarGold",Родичі поза законом (2023)
+https://ashdi.vip/video17/1/serials/the_outlaws_2023_webdl_1080p_ukr_eng_hurtom_96744/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/2/6/1976526.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Air: Большой прыжок (2023)
+https://o7.anwap.be/ohls/Bvqwf_5Ce1L9cs3jiZAjEw/1682180780/Air_Bolqshoj_pryzhok-38161_(anwap.org).m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/b9/Armageddon-poster.jpg" $ExtFilter="StarGold",Армагеддон (1998)
+https://ashdi.vip/video17/1/films/armageddon_1998_bdrip_1080p_h.265_3xukr_eng_hurtom_117754/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/58/d9644f5ad69e3ee8696b36fb75f05f.webp" $ExtFilter="StarGold",Блиск слави (1995)
+https://ashdi.vip/video22/1/films/glory_daze_1995_webdl_720p_61577/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://i80.fastpic.org/big/2016/0807/7a/e0a4e0e26f097162c96c8f2e51f35a7a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бэтмен против Супермена - На заре справедливости
+https://ashdi.vip/video22/1/films/batman_v_superman._dawn_of_justice_ultimate_edition_2016_bdremux_1080p_ukreng__sub_ukreng_hurtom_132199/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/3b/e1b7aa9e1d364f6870a5a48cdaef7b.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",В компанії чоловіків (2010)
+https://ashdi.vip/video22/2/new/the_company_men_2010_bdrip_1080p_166686/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/cb/6fbf8feea8bbbed99c6badbc10d24c.webp" $ExtFilter="StarGold",Велика гра / Ігри влади (2009)
+https://ashdi.vip/video22/1/films/state_of_play_2009_bdrip_1080p_h.265_3xukr_eng_hurtom_59398/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/df/DeepWater_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Глубокие воды (2022)
+https://ashdi.vip/video22/2/new/deep_water_136331/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/5c/The_town_soundtrack.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Город воров (2010)
+https://ashdi.vip/video22/1/films/the.town.2010.theatrical.cut.bdremux.1080p.ukr.eng.sub.ukr.eng_70007/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/4/3/425943.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Клерки 2 (2006)
+https://ashdi.vip/video22/2/films/clerks.ii.2006.1080p_137791/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/9c/f227ad318b413f37cd31642638571e.webp" $ExtFilter="StarGold",Марнотратники життя (2006)
+https://ashdi.vip/video22/1/films/man_about_town_2006_open_matte_webdl_1080p_2xukr_eng_hurtom_99139/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://i116.fastpic.org/big/2021/1207/c0/e55c872e8e074f558ae322b7445367c0.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Не думай дважды (2016)
+https://o2.anwap.be/ohls/JRez6ex7TUF-M0bYnZyiMQ/1745475909/Ne_dumaj_dvazhdy-16344_(anwap.org).m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/8/5/1884085.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Нежный бар (2021)
+https://ashdi.vip/video22/1/serials/the.tender.bar.2021.webrip.1080p.ukr.5.1.hdrezka.studio_51597/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/1/9/1755319.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Остання річ, що він хотів (2020)
+https://ashdi.vip/video22/1/new/the_last_thing_he_wanted_2020__uakino.club_155523/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/0/6/1879306.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Последняя дуэль (2021)
+https://ashdi.vip/video22/1/films/the_last_duel_2021_ukreng_sub.ukreng_webdl_1080p_hurtom_50828/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/e0/2fab5c63370f8c42b442c3301d2d32.webp" $ExtFilter="StarGold",Приголомшені та збентежені (1993)
+https://ashdi.vip/video22/1/films/dazed_and_confused_1993_bdrip_1080p_criterion_remastered_ukreng__sub_eng_hurtom_115039/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="http://kinozal.tv/i/poster/4/7/1489147.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Расплата (2016)
+https://o2.anwap.be/ohls/qFILdJHumoNIqfL8NwSa_A/1745474824/Rasplata-16177_(anwap.org).m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/39/ce2e179e6e0f6fc1f45ffdfe4b1772.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Силы природы (1999)
+https://ashdi.vip/video22/1/films/forces.of.nature.1999.webdl.1080p.2xukr.eng.sub.eng_67983/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://uakino.me/uploads/mini/poster/ea/e98eba5e0cfb7966210c0683b4abd6.webp" $ExtFilter="StarGold",У пошуках Емі (1997)
+https://ashdi.vip/video22/1/films/chasing_amy_1997_bdrip_1080p_85259/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Бен Аффлек" tvg-logo="https://kinozal.tv/i/poster/1/4/1981014.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Флэш (2023)
+https://ashdi.vip/video22/1/films/the.flash.2023.webdl.1080p.2xukr.eng.hurtom_97417/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Адам Сендлер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/d/db/Hubie_Halloween_%28film%29.jpg/640px-Hubie_Halloween_%28film%29.jpg" $ExtFilter="StarGold",Хэллоуин Хьюби (2020)
+https://ashdi.vip/video31/1/films/hubie.halloween.2020_ukr_59335/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="http://kinozal.tv/i/poster/9/5/1761695.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бладшот (2020)
+https://o4.anwap.be/ohls/jqU63U-NYgJhvrDadDMGpg/1745715115/Bladshot-25151_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinodrive.club/uploads/posts/2012-09/1348350247_p.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бойлерная (2000)
+https://ashdi.vip/video22/1/new/boiler_room_2000_bdrip_1080p_h.265_ukr_eng_17726/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://static.hdrezka.ac/i/2015/12/14/z9c95956ad6cfeb86y99a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бродяги (1997)
+https://o2.anwap.be/ohls/ofEuFq12BsdNiZ6MC6nOWg/1745714909/Brodyagi-12591_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/1c/Babylon_AD_poster.jpg/640px-Babylon_AD_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вавилон Н.Э.(2008)
+https://o7.anwap.be/ohls/VkDj6gdnv0f79ggZHG-qUw/1745714997/Vavilon_N.YE.-2344_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://i.ibb.co/C00mdKy/Knockaround-Guys.jpg" $ExtFilter="StarGold",Вышибалы (Крутые парни) (2001)
+https://o8.anwap.be/ohls/WmyOn-9Qp7LQV-WR_xubww/1745714933/Vyshibaly-41821_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/9d/Two_fast_two_furious_ver5.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Двойной форсаж (2003)
+https://ashdi.vip/video25/2/films/forsazh_2_976/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/8e/Billy_Lynn%27s_Long_Halftime_Walk.jpg" $ExtFilter="StarGold",Долгая прогулка Билли Линна в перерыве футбольного матча (2017)
+https://o1.anwap.be/ohls/ODVVQFIyAVmF4Pcv6gNuiw/1745709584/Dolgaya_progulka_Billi_Linna_v_pereryve_futbolqnogo_matcha-16549_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/52/Pacifier_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Лысый нянька: Спецзадание (2005)
+https://o5.anwap.be/ohls/uUfW6BJmFUogrSy3-25jWQ/1745715033/Lysyj_nyanqka_Speczadanie-2462_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/95/Manapartposter1.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Одиночка (2003)
+https://ashdi.vip/video25/1/new/a_man_apart_2003_bdrip_720p_open_matte_17010/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinozal.tv/i/poster/2/1/691021.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Признайте меня виновным (2006)
+https://ashdi.vip/video25/1/films/find_me_guilty_2006_bdrip_1080p_ukreng__sub_eng_hurtom.com__by_aajj_90464/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/69/Riddick_poster.jpg/210px-Riddick_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Риддик (2013)
+https://vs36.vcdn.biz/a135fa94716a875f85abb8a5a9b485a5_megogo/vod/hls/b/450_900_1350_1500_2000/u_sid/0/o/5068491/u_uid/0/u_vod/3/u_device/cms_html5/a/7/type.amlst/chunklist-sid2008983206-b2000000.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/1c/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D1%82%D0%B8_%D1%80%D1%8F%D0%B4%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%A0%D0%B0%D0%B9%D0%B0%D0%BD%D0%B0.jpg" $ExtFilter="StarGold",Спасти рядового Райана (1998)
+https://o1.anwap.be/ohls/AEDfoSUL9V4rGlCC9nov3w/1745715460/Spasti_ryadovogo_Rajana-2056_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinozal.tv/i/poster/1/7/1274317.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Стражи галактики (2014)
+https://o1.anwap.be/ohls/TVWl5C6j6X3jfl-BwG7kvw/1745649324/Strazhi_Galaktiki-11278_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinozal.tv/i/poster/3/4/1557334.jpg" $ExtFilter="StarGold",Стражи Галактики 2 (2017)
+https://o2.anwap.be/ohls/wwTXsg3lxmFC12Txna_XRA/1745649019/Strazhi_Galaktiki._CHastqnbsp2-17121_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4o9U2jM9wUOajEFNL1sMVrc6cp66lT92zCg&s" $ExtFilter="StarGold",Стражи Галактики 3 (2023)
+https://o8.anwap.be/ohls/v9IOrbG9GO5lIeiHuJRn2w/1745648761/Strazhi_Galaktiki._CHastq_3-38297_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/f9/The_Guardians_of_the_Galaxy_Holiday_Special.jpg" $ExtFilter="StarGold",Стражи Галактики: Праздничный спецвыпуск (2022)
+https://o3.anwap.be/ohls/zS0RewLAFQj1llijI5a36g/1745648866/Strazhi_Galaktiki_Prazdnichnyj_specvypusk-36238_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/09/Xxx_movie.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Три икса (2002)
+https://o5.anwap.be/ohls/l565ZALpPjNuybc1ScP8hg/1745715089/Tri_iksa-2770_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/84/XXx-_Return_of_Xander_Cage_2.jpeg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Три икса: Мировое господство (2017)
+https://o1.anwap.be/ohls/z4QTKnOztraezPYg6WRhOQ/1745715169/Tri_iksa_Mirovoe_gospodstvo-16563_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://i116.fastpic.org/big/2022/0311/7a/ece31de78b10b61ddf61335c047b367a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Тройной форсаж: Токийский дрифт (2006)
+https://ashdi.vip/video25/2/films/forsazh_3_977/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/3b/The_Fast_and_the_Furious.jpg/212px-The_Fast_and_the_Furious.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж (2001)
+https://ashdi.vip/video17/2/films/forsazh_1_975/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinozal.tv/i/poster/3/8/1979038.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 10 (2023)
+https://ashdi.vip/video28/1/films/forsazh_8_1467/hls/AamXiHaGjuRfnxH4Bg==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://images2.imgbox.com/e8/9c/6zgkIF8Q_o.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 4 (2009)
+https://o1.anwap.be/ohls/__mUW46Jj2jg1Yd9O2BKVg/1745715382/Forsazh_4-2107_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://i72.fastpic.org/big/2015/0708/7d/d22f296a18ddf75521aca048842ac47d.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 5 (2011)
+https://o1.anwap.be/ohls/k4NL1H1VNd6ZTQOkIdUF8g/1745715439/Forsazh_5-597_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://i115.fastpic.org/big/2021/0904/fd/58045373537a08d3f0f5d3ca3308b5fd.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 6 (2013)
+https://o1.anwap.be/ohls/HKmB_0jElpc4-TZ8uRRKug/1745715423/Forsazh_6-8449_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="http://lostpix.com/img/2019-11/04/j0wlkft2j8vux4nlsimzgjpml.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 7 (2015)
+https://o1.anwap.be/ohls/2fvko5UhCgfXsASOvKcLrQ/1745715362/Forsazh_7-13261_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/5f/%D0%A4%D0%BE%D1%80%D1%81%D0%B0%D0%B6_8.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 8 (2017)
+https://ashdi.vip/video28/1/films/forsazh_8_1467/hls/AamXiHaGjuRfnxH4Bg==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/9e/Fast_%26_Furious_9_%28poster%29.jpg/250px-Fast_%26_Furious_9_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж 9 (2021)
+https://o5.anwap.be/ohls/NhHRML2Rwxi-FI5HnBc8ug/1745715062/Forsazh_9-30286_(anwap.org).m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://kinoafisha.ua/upload/2018/12/films/8662/1zpo2d3chobbs-i-shou.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Форсаж: Хоббс и Шоу (2019)
+https://ashdi.vip/video28/1/films/gobs__shou_358/hls/AamXiHaGjuRfnxH4Bg==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/92/Movie_poster_the_chronicles_of_riddick.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Хроники Риддика (2004)
+https://ashdi.vip/video25/1/films/the.chronicles.of.riddick.dircut.hurtom.2004.bdremux_3063/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Вин Дизель" tvg-logo="https://s2.vcdn.biz/static/f/3914762231/image.jpg/pt/r300x423x4" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Чёрная дыра (1999)
+https://ashdi.vip/video25/1/films/pitch.black.dircut.hurtom.2000.bdremux_3061/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/9b/Ast%C3%A9rix_et_Ob%C3%A9lix-_L%27Empire_du_Milieu.jpg/250px-Ast%C3%A9rix_et_Ob%C3%A9lix-_L%27Empire_du_Milieu.jpg" $ExtFilter="StarGold",Астерикс и Обеликс: Поднебесная (2023)
+https://o7.anwap.be/ohls/qkiHXWpf98CZvxGOgsqySw/1745723348/Asteriks_i_Obeliks_Podnebesnaya-37191_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/64356c8e40c8d481752763.webp" $ExtFilter="StarGold",Афера по-французьки (2018)
+https://ashdi.vip/video25/1/new3/le_monde_est__toi_2018_webdl_1080p_ukr_fre_hurtom_14612/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/30/Crimson_Rivers_cover.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Багровые реки (2001)
+https://o2.anwap.be/ohls/CBlCbe0pMBk4jVJvxfB5dQ/1745723122/Bagrovyee_reki-1915_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uakino.me/uploads/posts/2025-04/qw3e4rty.png" $ExtFilter="StarGold",Бенгер (2025)
+https://ashdi.vip/video6/1/new/banger.2025.ua.dub.ledoyen_171269/hls/1080/AamXg3GRmPtdmw==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/65/654cafa8043d1863157739.webp" $ExtFilter="StarGold",Блуберрі (2004)
+https://ashdi.vip/video25/1/films/blueberry_2004_bdrip_1080p_69895/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/4/48/Brotherhood_of_the_wolf_poster.jpg" $ExtFilter="StarGold",Братство волка (2001)
+https://o10.anwap.be/ohls/njxAvg_pBdkA8E0V-s-RvA/1745538408/Bratstvo_volka-6681_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/6493ed172caa0841596720.webp" $ExtFilter="StarGold",Враг государста №1 (2008)
+https://o2.anwap.be/ohls/jWxHBlAGSxAi_pDvm0zS1Q/1745723681/Vrag_gosudarstva_1-14011_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/6493ed8695897401240711.webp" $ExtFilter="StarGold",Враг государста №1 Легенда (2008)
+https://o2.anwap.be/ohls/qQdmx1rulYq62DrsGVoUnA/1745723662/Vrag_gosudarstva_1_Legenda-13955_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyY2mh10X6qsslbEPlCxwJ7Mgd7HPE5Z5Xw&s" $ExtFilter="StarGold",Все ради хита (2025)
+https://o9.anwap.be/ohls/xmweUUGj4xUHR-6QDZW2MA/1744047929/Banger-45222_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/644283cba330a650454770.webp" $ExtFilter="StarGold",Відок: Імператор Парижа (2018)
+https://ashdi.vip/video25/1/films/the_emperor_of_paris_2018_bdrip_1080p_74647/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/fe/%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C_%D0%B4%D1%80%D1%83%D0%B7%D0%B5%D0%B9_%D0%9E%D1%83%D1%88%D0%B5%D0%BD%D0%B0-%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%802.jpg" $ExtFilter="StarGold",Двенадцать друзей Оушена (2005)
+https://ashdi.vip/video18/1/films/12_druzv_oushena_2951/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/65/65796d50c73ba047125724.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",День расплаты (2003)
+https://ashdi.vip/video25/1/films/the_reckoning_2003_webdl_1080p_ukreng_sub_eng_hurtom_111394/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/60/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%94%D0%B5%D1%84%D0%BE%D0%BB%D1%82.png/640px-%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%94%D0%B5%D1%84%D0%BE%D0%BB%D1%82.png" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Дефолт (2018)
+https://o4.anwap.be/ohls/50fpnNmrzM5_6UUtl20Qmg/1745723408/Defolt-29399_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserials.pro/posters/2777.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Джейсон Борн (2016)
+https://o2.anwap.be/ohls/2tyIKn4LQlUffd0Mh8lhIA/1745723605/Dzhejson_Born-15778_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/64ca6ee86f04c467743191.webp" $ExtFilter="StarGold",Джефферсон в Парижі (1995)
+https://ashdi.vip/video25/1/new/jefferson_in_paris_1995_ukr.ttp_for_intwestdistribution_eng_ac3_webdl_720p_hurtom_by_urij546724_20859/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThkfJR3AKii2C98nkO0VOLHLpi7dvW4tnN4w&s" $ExtFilter="StarGold",Дикарь (2017)
+https://o2.anwap.be/ohls/AlmYqSs5_KDOHmScj4TNAA/1745723564/Dikarq-19010_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/8a/Dobermann_1997.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Доберман (1997)
+https://o2.anwap.be/ohls/Uz9UF3HiW2pBmfsH6EV_zw/1745723716/Doberman-1408_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNsIyM4o-4P7gUJzJHpuSuBTtHHc6nGLnU1A&s" $ExtFilter="StarGold",Дольче! (2024)
+https://o9.anwap.be/ohls/FPr7p62e92H7yvoHMaU4sw/1744092487/Dolqche-45205_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/5c/Elizabeth_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Елизавета (1998)
+https://o1.anwap.be/ohls/2wcyamvOTpJrv7kGlyVTMQ/1745723751/Elizaveta-12541_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/92/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%96%D0%B0%D0%BD%D0%BD%D0%B0-%D0%B4%27%D0%90%D1%80%D0%BA.jpg/234px-%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%D0%96%D0%B0%D0%BD%D0%BD%D0%B0-%D0%B4%27%D0%90%D1%80%D0%BA.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Жанна Д'Арк (1999)
+https://o6.anwap.be/ohls/38nR4ylp7IQBqo0SXKM8mA/1745723369/ZHanna_daposArk-34981_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/66/6635de884c8dc936491808.webp" $ExtFilter="StarGold",За течією (2009)
+https://ashdi.vip/video25/1/films/_deriva_2009_webdl_1080p_126129/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFGyewCkgkW1ZKSPpH0hXkbOnjUtr2YbaYEA&s" $ExtFilter="StarGold",Каким ты меня хочешь (1996)
+https://o1.anwap.be/ohls/ow_1HXswkPPTVsl9N4Re3g/1745723858/Kakim_ty_menya_hocheshq-15110_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/d9/%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_1996%29.jpg" $ExtFilter="StarGold",Квартира (1996)
+https://o8.anwap.be/ohls/0yKNWT4atxCvcRa-ychGEg/1745723304/Kvartira-15076_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-O9vmpq73e7vZjo9QqhTiKouK0ZlrRGXokQ&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Красавица для чудовища (2017)
+https://o2.anwap.be/ohls/rH_B9lrNHHhfnBmJNFYUYA/1745723767/Krasavica_i_chudoviwe-11012_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://ru-images.kinorium.com/movie/1080/1630770.jpg?1534454711" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мир принадлежит тебе (2018)
+https://o3.anwap.be/ohls/Sn7pG269fQtoo3pF6R6z0g/1745723529/Mir_prinadlezhit_tebe-20485_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/bd/%D0%9C%D0%BE%D0%B9_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8C_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2015%29.jpg" $ExtFilter="StarGold",Мой король (2015)
+https://o1.anwap.be/ohls/QFoWb4RUk26th_u3cUcgHQ/1745724015/Moj_korolq-15006_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uakino.me/uploads/mini/poster/0f/487a37d5f8977945e55c97382bf1c3.webp" $ExtFilter="StarGold",Небезпечний метод (2011)
+https://ashdi.vip/video6/1/films/a_dangerous_method_2011_bdrip_1080p_h264_ukr_eng_hurtom_117753/hls/1080/AamXg3GRmPtdmw==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/66/66f51bb6dd0cd739875563.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ненависть (1995)
+https://ashdi.vip/video25/1/new/la_haine_21095/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/f3/Irreversible_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Необратимость (2003)
+https://o4.anwap.be/ohls/K01EAXNvkPHyi_CLp5BjnQ/1745723470/Neobratimostq._Polnaya_inversiya-28693_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://thumbs.filmix.my/posters/2115/thumbs/w140/nepokornyy-m233diterran233es-1999_10735.jpg" $ExtFilter="StarGold",Непокорный (1999)
+https://o1.anwap.be/ohls/Dsykv-aZt7brOe5mYAP3vA/1745723999/Nepokornyj-15109_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/ef/Child_44.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Номер 44 (2015)
+https://o1.anwap.be/ohls/vDF_X65WdCXAAYWRYHABcw/1745723701/Nomer_44-13708_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/5/55/A_Dangerous_Method.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Опасный метод (2012)
+https://o1.anwap.be/ohls/yYtW9-455Wvwz5Tz6s_SNA/1745723817/Opasnyj_metod-9358_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbR5j4h29qNnDPFLiR6v7nO9hUmnxYX_VANA&s" $ExtFilter="StarGold",Особенные (2019)
+https://o5.anwap.be/ohls/kuttNkwlkQAQVSbuZD-Fog/1745723154/Osobennyee-25059_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://static.hdrezka.ac/i/2016/5/31/hed798d07e80fub47v19e.jpg" $ExtFilter="StarGold",Партизан (2020)
+https://o5.anwap.be/ohls/SdxwioUHLC-U2VhTWB8mdg/1745723981/Partizan-14288_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/08/Underwater_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Под водой (2020)
+https://o5.anwap.be/ohls/1FaxZ5cj1ni-e1rToldWnA/1745723494/Pod_vodoj-24583_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/37/Eastern_Promises_DVD_cover.jpg" $ExtFilter="StarGold",Порок на экспорт (2007)
+https://o6.anwap.be/ohls/wsOqxemqIy0R4--OrixTYA/1745723389/Porok_na_yeksport-33633_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://kinogo.mn/uploads/mini/shortmob/db/025bc5bf1437d0650af717b0ce0cd6.jpg" $ExtFilter="StarGold",Рио, я люблю тебя (2014)
+https://o1.anwap.be/ohls/iM6iDwkrfYloEgyJC8wiZw/1745723735/Rio_ya_lyublyu_tebya-12043_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/uk/a/a3/The_Shrouds_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg" $ExtFilter="StarGold",Саван (2024)
+https://o10.anwap.be/ohls/MjRia4X4xKBHC9yVKo-sjA/1745723180/Savan-45328_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://ru-images.kinorium.com/movie/300/10435775.jpg?1738563084" $ExtFilter="StarGold",Сент-Экзюпери (2024)
+https://o9.anwap.be/ohls/XswNL8KAKUXCq9nAb4NyBw/1745723206/Sent-YEkzyuperi-44236_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e7/Damaged_%282024_film%29_poster.jpg" $ExtFilter="StarGold",След киллера (2024)
+https://o8.anwap.be/ohls/Qja0C7fPwZp7JdOFj93o4w/1713123146/Sled_killera-41679_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://static.hdrezka.ac/i/2015/10/12/l5e99bbe376c1yg31j29z.jpg" $ExtFilter="StarGold",Страшные сказки (2015)
+https://o1.anwap.be/ohls/98nn7M0slMeEBf7fu4uj0w/1745723625/Strashnyee_skazki-14085_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/64/64ad10e50367a109129640.webp" $ExtFilter="StarGold",Тайные агенты (2004)
+https://ashdi.vip/video25/1/films/agents_secrets_2004_ukrfre_webdlripavc_hurtom_84369/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/31/Trance_poster.jpg" $ExtFilter="StarGold",Транс (2013)
+https://o1.anwap.be/ohls/OIIT2YD5hIOFSbITzuIX_Q/1745723834/Trans-8180_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/17/%D0%A2%D1%80%D0%B8_%D0%BC%D1%83%D1%88%D0%BA%D0%B5%D1%82%D1%91%D1%80%D0%B0_-_%D0%94%E2%80%99%D0%90%D1%80%D1%82%D0%B0%D0%BD%D1%8C%D1%8F%D0%BD_-_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.png" $ExtFilter="StarGold",Три мушкетёра: Д’Артаньян (2023)
+https://o7.anwap.be/ohls/kDOk2jiznqxZBToiWeiPsw/1681076366/Tri_mushketyora_DArtanqyan-38107_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://thumbs.filmix.my/posters/5634/thumbs/w220/tri-mushketera-miledi-2023_163356.jpg" $ExtFilter="StarGold",Три мушкетёра: Миледи (2023)
+https://o8.anwap.be/ohls/ctZEB9baPiB48YweyDLtDw/1704956786/Tri_mushketyora_Miledi-40527_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/66/66cc3c6c89e1b704026991.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Читай по губам (2001)
+https://ashdi.vip/video25/2/films/sur_mes_lvres_2001_bdrip_1080p_ukr_fre_hurtom_138967/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://kinogo2.uzor.su/uploads/posts/2020-10/1603104037_druzja-na-svoju-golovu.jpg" $ExtFilter="StarGold",Чужое счастье (2020)
+https://o5.anwap.be/ohls/h7On8P1W7Nii2R9p8p8pEA/1745723434/Le_bonheur_des_uns...-27364_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/2/29/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2018%29.jpg/211px-%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2018%29.jpg" $ExtFilter="StarGold",Чёрная полоса (2018)
+https://o3.anwap.be/ohls/vW2vSZ2aAXjcS2t5zEVNIw/1745723511/CHernaya_polosa-21391_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/16/Juste_la_fin_du_monde_%28film%29.jpg/250px-Juste_la_fin_du_monde_%28film%29.jpg" $ExtFilter="StarGold",Это всего лишь конец света (2016)
+https://o1.anwap.be/ohls/2SM3j1IOHqMeZ8E5fdr8vA/1745723581/YEto_vsego_lishq_konec_sveta-17599_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/7a/%D0%AD%D1%82%D0%BE%D1%82_%D0%BD%D0%B5%D0%BB%D0%BE%D0%B2%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC_2015%29.jpg" $ExtFilter="StarGold",Этот неловкий момент (2014)
+https://o1.anwap.be/ohls/Wbihl76d1pqQ-Ikwomk1Ew/1745723645/YEtot_nelovkij_moment-14060_(anwap.org).m3u8
+#EXTINF:-1 group-title="Венсан Кассель" tvg-logo="https://uaserial.top/images/serials/65/651043af503e3480045843.webp" $ExtFilter="StarGold",Іменинниця (2001)
+https://ashdi.vip/video25/1/films/birthday_girl_2001_webdl_1080p_95576/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64de1751059ac143430106.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",10 минут спустя (Обратный отсчёт) 2019
+https://ashdi.vip/video17/1/films/10_minutes_gone_2019_1080p_ukr_eng_hurtom_47662/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/658aa9b216369125282276.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",12 обезьян (1995)
+https://ashdi.vip/video17/1/new4/twelve_monkeys_1995_bdrip_1080p_h.265_3xukr_eng_12585/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/fe/16_Blocks.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",16 кварталов (2006)
+https://ashdi.vip/video17/1/new/16_blocks_2006_3xukreng_bdrip_1080p_hurtom_18239/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://kinozal.tv/i/poster/8/8/1590588.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Акт мести (Акты насилия) (2018)
+https://ashdi.vip/video17/1/new3/acts_of_violence_2018_bdrip_1080p_ukrenghurtom_39308/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64a28391bc473213404171.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Альфа Дог (2007)
+https://ashdi.vip/video17/1/new4/alpha_dog_2006_bdrip_1080p_9431/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/9f/American_Siege_%28film%29.jpg/960px-American_Siege_%28film%29.jpg" $ExtFilter="StarGold",Американская осада (2021)
+https://o6.anwap.be/ohls/8IbT7b_O0-wliLtvbT3E4g/1746954480/Amerikanskaya_osada-32767_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/656f09b94505d250413264.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Армагеддон (1998)
+https://ashdi.vip/video17/1/films/armageddon_1998_bdrip_1080p_h.265_3xukr_eng_hurtom_117754/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/66/664db4be1f703022668008.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бандиты (2001)
+https://ashdi.vip/video17/1/films/bandits_2001_bdrip_1080p_127882/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64ca6e3377c1b644737725.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Без дурнів (1994)
+https://ashdi.vip/video17/1/films/nobodys_fool_1994_webdl_1080p_71379/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/7/7f/White_Elephant_%282022_film%29.jpg/202px-White_Elephant_%282022_film%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Белый слон (2022)
+https://ashdi.vip/video17/1/films/white_elephant_2022_bdrip_1080p_ukr.eng_hurtom_87955/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/6/68/Gasoline_Alley_%282022_film%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бензиновая аллея (2021)
+https://ashdi.vip/video17/1/films/gasoline_alley_2022_bdremux_1080p_ukr_eng_hurtom__109806/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/95/Billy_Bathgate_poster.jpg/222px-Billy_Bathgate_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Билли Батгейт (1991)
+https://ashdi.vip/video17/1/films/billy_bathgate_1991_bdrip_1080p_h.265_ukr_eng_hurtom_79617/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://nnmstatic.win/forum/image.php?link=https://c.radikal.ru/c34/2111/0b/b5274ef2962b.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бомбардировка (2018)
+https://o5.anwap.be/ohls/Do11278DyDUr_cr-w2ivpw/1745155804/Nesgibaemyj__duh-20782_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLD9Kv-5IHDRkythOACGfLblg50vuEEe91RQ&s" $ExtFilter="StarGold",Брешь (2020)
+https://o4.anwap.be/ohls/Cm5yr9hELqeufHwV8it0Tg/1745156223/Breshq-28465_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/7a/G.I._Joe_Retaliation_.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Бросок кобры 2 (2013)
+https://ashdi.vip/video17/1/films/ataka_kobri_2013/g.i.joe.retaliation.extended.cut.2013..bdrip1080p.ukr.by.demrandir_2067/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64d4b0f8580fd036814375.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",В облозі (2019)
+https://ashdi.vip/video17/1/films/trauma_center_2019_bdrip_1080p_ukreng_hurtom_42728/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/a/ac/Vendetta_%28film%2C_2022%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вендетта. Банды Атланты (2022)
+https://ashdi.vip/video17/1/films/vendetta.2022.amzn.webdl.1080p.ukr.eng_70452/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://i115.fastpic.org/big/2021/0628/7c/27de508afb50b713a342e480075b347c.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Вердикт (1982)
+https://ashdi.vip/video17/1/films/the_verdict_1982_ukreng_bdripavc_hurtom_73420/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2015/4/22/b825a479eab11el43y47r.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Война Харта (2002)
+https://ashdi.vip/video17/1/new/harts_war_2002__20450_bdrip_720p.x264.ukr_ac3.5.1384eng.hurtom_by_digen_16204/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXu4Enzg0osUBFSSCEarkVlixawd9x_sD60Q&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Время умирать (2022)
+https://o6.anwap.be/ohls/w_b2xkL2hH2K4mnTYiEc1w/1745155926/Vremya_umiratq-33442_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/69/Survive_the_Game_%28film%2C_2021%29.jpg/1200px-Survive_the_Game_%28film%2C_2021%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Выжить в игре (2021)
+https://o6.anwap.be/ohls/H6LTRHDe3sU1kWZzVlfsLg/1745156017/Vyzhitq_v_igre-33891_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2014/12/19/k929e50862f58kq32l20i.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Герой-одиночка (1996)
+https://ashdi.vip/video17/1/new/last_man_standing_1996_bdrip_1080p_19835/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/9/9e/Sincitypostercast.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Город грехов (2005)
+https://ashdi.vip/video17/2/films/msto_grxv_3468/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/0b/Grindhouse_%28poster%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Грайндхаус (2007)
+https://ashdi.vip/video17/1/new/planet_terror_2007_bdrip_ukreng_16369/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64d10d75e7618723932479.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Гудзонский ястреб (1991)
+https://ashdi.vip/video17/1/new3/hudson.hawk.1991.1080p.bluray.x264psychd_14786/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/644a883a4dcc8052112645.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Двойной КОПец (2010)
+https://ashdi.vip/video17/1/films/cop_out_2010_bdrip_1080p_h.265_2xukr_eng_hurtom_99063/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://goblins-online.ru/images/poster/devyat-yardov.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Девять ярдов (2000)
+https://ashdi.vip/video17/1/new2/the_whole_nine_yards_2000_webdl_1080p_3xukr_eng_hurtom_14367/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="http://kinozal.tv/i/poster/7/4/609374.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Девять ярдов 2 (2003)
+https://ashdi.vip/video17/1/new2/the_whole_ten_yards_2004_bdrip_1080p_14368/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://kinozal.tv/i/poster/7/4/1947774.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Детектив Найт: Искупление (2022)
+https://ashdi.vip/video17/1/films/detective_knight_redemption_2022_bdremux_1080p_ukr_eng_hurtom_108106/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/655739390f4ff607353467.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Детектив Найт: Мерзавец (2022)
+https://ashdi.vip/video17/1/films/detective_knight_rogue_2022_bdremux_1080p_ukr_eng_hurtom_109271/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/655739284edf2367926999.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Детектив Найт: Независимость (2023)
+https://ashdi.vip/video18/1/films/detective_knight_independence_2023_bdremux_1080p_ukr_eng_hurtom_109270/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/32/Vice_2015_poster.jpg/210px-Vice_2015_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Добро пожаловать в рай (2015)
+https://o1.anwap.be/ohls/cAEY_oBNnSyHfyz1iOsTvQ/1745156441/Dobro_pozhalovatq_v_raj-12791_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/b1/Survive_the_Night_%28film_2020%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Дожить до утра (2020)
+https://o4.anwap.be/ohls/HkncBeNyLFWlTMPLPAGwBw/1745156284/Dozhitq_do_utra-25904_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2017/5/25/ce1b3cb42f642ol54z90v.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Его собачье дело (2017)
+https://ashdi.vip/video17/1/new4/once_upon_a_time_in_venice_2017_bdrip_1080p_h.265_2xukr_eng_hurtom_12802/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/d/dc/%D0%95%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE_2017.jpg/250px-%D0%95%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE_2017.jpg" $ExtFilter="StarGold",Его собачье дело (2017)
+https://o2.anwap.be/ohls/bwZrj9wJYCuw-pwx_pIG1g/1745156382/Ego_sobachqe_delo-17403_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/6433e851cef1f256850244.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Жажда смерти (2018)
+https://ashdi.vip/video17/1/new4/death_wish_2018_bdrip_1080p_ukr_eng_hurtom_8089/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://kinostar.me/uploads/posts/2021-07/e47247f8b8ccd4baea.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",За гранью жизни (2021)
+https://o4.anwap.be/ohls/3Of7BeTI9yLxNbL7JNW0LQ/1745156156/Za_granqyu_zhizni-30801_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/6523df25a4dca112483717.webp" $ExtFilter="StarGold",Загін «Примара» (2022)
+https://ashdi.vip/video18/1/serials/a_day_to_die_2022_bdrip_1080p_ukr_eng_hurtom_104889/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/c/cd/Hostage_movie_poster.jpg/204px-Hostage_movie_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Заложник (2005)
+https://ashdi.vip/video17/1/films/hostage_2005_ger_bdremux_1080p_3xukreng__sub_eng_hurtom_99135/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uakino.me/uploads/mini/poster/23/046b4fae6c51e3b7247735f726e006.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Захід сонця / Захід (1988)
+https://ashdi.vip/video18/1/films/sunset_1988_webrip_1080p_63217/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/7/74/Cosmic_Sin.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Звездный рубеж (2021)
+https://ashdi.vip/video18/1/films/cosmic_sin_2021_bdrip_1080p_ukr_eng_hurtom_47184/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/ec/%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%B5%D1%86.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Идеальный незнакомец (2007)
+https://ashdi.vip/video17/1/new4/perfect_stranger_2007_bdrip_1080p_h.265_2xukr_eng_hurtom_5320/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="http://kinozal.tv/i/poster/8/6/669586.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",История о нас (1999)
+https://ashdi.vip/video17/1/films/the_story_of_us_1999_bdrip_1080p_60249/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/8b/Fire_with_Fire.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Клин клином (2012)
+https://ashdi.vip/video17/1/new/fire_with_fire_2012_bdrip_1080p_3xukr_eng_sub_ukr_enghurtom_19812/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/2/26/Moonrise_Kingdom.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Королевство полной луны (2012)
+https://ashdi.vip/video18/1/new3/moonrise_kingdom_2012_bdrip_1080p_ukr.eng_hurtom_15093/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2014/12/19/gc81c4846ae8epa78q57w.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Костер тщеславий (1990)
+https://ashdi.vip/video18/1/films/the_bonfire_of_the_vanities_1990_bdrip_1080p_94008/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64d1073e8c775312182121.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Країна (1989)
+https://ashdi.vip/video17/1/films/in_country_1989_webdl_1080p_70886/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="http://kinozal.tv/i/poster/8/1/1587081.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепкий орешек (1988)
+https://ashdi.vip/video17/2/films/1._die_hard_1988_bdremux_1080p_3xukreng__sub_ukreng_hurtom_141085/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/c/c5/Diehard2.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепкий орешек 2 (1990)
+https://ashdi.vip/video17/2/films/mcznij_gorshok_2_1808/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://i60.fastpic.org/big/2015/0321/d9/08b8711408ec39fdae0c2cdedd5103d9.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепкий орешек 3 (1995)
+https://ashdi.vip/video17/1/films/mcznij_gorshok_3_1809/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/b3/LFoDHPoster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепкий орешек 4 (2007)
+https://ashdi.vip/video17/1/films/mcznij_gorshok_4_1810/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2022/1/6/a621b1c16773dda61f68g.png" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепость (2021)
+https://o6.anwap.be/ohls/OVkRCbIFggELogGma_B6ng/1745155856/Krepostq-32546_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/6/68/Fortress_Sniper%27s_Eye.jpg/1200px-Fortress_Sniper%27s_Eye.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Крепость 2: Глаз снайпера (2022)
+https://o6.anwap.be/ohls/totIy3J25twNfsiFq-aOLA/1745109514/Krepostq_2__Glaz_snajpera-33923_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/640c8110301e1238799408.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Криминальное чтиво (2012)
+https://ashdi.vip/video17/2/films/krimnalne_chtivo_2401/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/bb/Disneys_the_kidposter.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Малыш (2000)
+https://ashdi.vip/video17/1/films/the_kid_2000_amazon_webdl_1080p_2xukr.eng_sub.eng_hurtom_120181/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="http://kinozal.tv/i/poster/1/3/421313.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Меркурий в опасности (1998)
+https://ashdi.vip/video17/1/new/mercury_rising_1998_bdrip_1080p_h.265_ukr_eng_hurtom_17924/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://io.gidonline.fun/imgs/61/63176.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Миссия ассасина (2023)
+https://o7.anwap.be/ohls/6tzRo2zEXQu_Ay8-tSg6hw/1745113004/Missiya_assasina-38016_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/f/f0/%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%B3%D1%80%D0%B5%D1%85%D0%BE%D0%B2_2.jpeg/210px-%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%B3%D1%80%D0%B5%D1%85%D0%BE%D0%B2_2.jpeg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Місто гріхів 2: Жінка, заради якої варто вбивати (2014)
+https://ashdi.vip/video18/1/films/msto_grxv_2014_3372/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://www.themoviedb.org/t/p/original/EktjFIPWceg2MWOorzHsPj1gZ1.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Міцний горішок: гарний день аби померти (2013)
+https://ashdi.vip/video18/1/films/mcznij_gorshok_5_1811/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/c/c0/%D0%9D%D0%B0_%D1%80%D0%B0%D1%81%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B8_%D1%83%D0%B4%D0%B0%D1%80%D0%B0.jpg/201px-%D0%9D%D0%B0_%D1%80%D0%B0%D1%81%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B8_%D1%83%D0%B4%D0%B0%D1%80%D0%B0.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",На расстоянии удара (1993)
+https://ashdi.vip/video13/1/new3/striking.distance.1993.bdrip.1080p.ukr.eng_40275/hls/DK6XiHeLjuRZhAb4/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/da/Marauders_%28film%2C_2016%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Налетчики (2016)
+https://ashdi.vip/video18/1/new3/marauders_2016_bdrip_1080p_ukr_eng_hurtom_14575/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64afb7fe6e6ce023866885.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Не в том месте (2022)
+https://ashdi.vip/video17/1/films/wrong_place_2022_bdripavc_ukr.eng_sub_ukr.eng_hurtom_95171/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/7/7d/Unbreakable_cover.jpg/212px-Unbreakable_cover.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Неуязвимый (2000)
+https://ashdi.vip/video16/2/films/nevrazlivij_602/hls/AqaXi3aPjuZdhA7/Dw==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/655b4ff00e661076235571.webp" $ExtFilter="StarGold",Норт (1994)
+https://ashdi.vip/video18/1/serials/north_1994_ukreng_bdripavc_hurtom_129204/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/b/bc/Trauma_center.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ночь в осаде (2019)
+https://o3.anwap.be/ohls/d2TwPGPFqevfaZ0brWo-sg/1745119503/Nochq_v_osade-24167_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uakino.me/uploads/mini/poster/74/81169c830d4f82c644f986b0ab88a9.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Одного разу в Голлівуді (2008)
+https://ashdi.vip/video18/1/new2/what_just_happened_2008_ukreng_sub.eng_bdrip_720p_hurtom__hdclub_14468/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64c7c936997fd476630632.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Осада (1998)
+https://ashdi.vip/video17/1/new/the_siege_1998_hybrid_1080p_open_matte_17051/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/65425c9879c17007807034.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Пастка 44 (2011) UA
+https://ashdi.vip/video17/1/new3/catch_.44_2011_ukreng_bdrip_hurtom_40249/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/645cfe1dc62b8402867972.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Первое убийство (2017)
+https://ashdi.vip/video17/1/new3/first.kill.2017.1080p.bdrip.ukr.eng_14839/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/645d615c3f909584793043.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Пережити ніч (2020)
+https://ashdi.vip/video17/1/films/survive_the_night_2020_bdrip_1080p_ukr_eng_hurtom_52637/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uakino.me/uploads/mini/poster/0c/47cc9f4d1736145bb97fd89b7992eb.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Планета страха (2007)
+https://ashdi.vip/video18/1/new/planet_terror_2007_bdrip_ukreng_16369/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/83/Setup_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Подстава (2011)
+https://ashdi.vip/video17/1/films/setup_2011_deu_transfer_open_matte_bdrip_1080p_h.265_3xukr_eng_hurtom_133876/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://io.gidonline.fun/imgs/37/36396.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Полное уничтожение (2020)
+https://o4.anwap.be/ohls/4s760cnE342jp9IjjY5qsg/1745095926/Hard_Kill-27032_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64bbea87cffa2749697005.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Полночь на злаковом поле (2022)
+https://ashdi.vip/video18/1/films/midnight.in.switchgrass.2021.webdlrip.1080p.ukr.5.1.hdrezka.studio_48078/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/67/6703a8b734aa1956897431.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Последний бойскаут (1991)
+https://ashdi.vip/video17/1/new2/the_last_boy_scout_1991_bdremux_1080p_3xukreng__sub_eng_hurtom_14456/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/f/f0/Apex_%28film%2C_2021%29.jpg/640px-Apex_%28film%2C_2021%29.jpg" $ExtFilter="StarGold",Преступный квест (2021)
+https://o6.anwap.be/ohls/sD4lYd8GUtjD1eTDd_-cSg/1745155562/Prestupnyj_kvest-32052_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://i116.fastpic.org/big/2022/0219/51/7e01c795e7d9cbd4fd27795ce64cf851.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Призыв (2022)
+https://o6.anwap.be/ohls/ZCwseuEM2pUig6YIhAoNwg/1745096060/Incarnation-33326_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/35/%D0%9F%D1%80%D0%B8%D0%BD%D1%86_%28%D0%BA%D0%B8%D0%BD%D0%BE%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Принц (2014)
+https://ashdi.vip/video17/1/films/the_prince_2014_2xukreng_bdripavc_hurtom_54153/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/a/a7/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%22%D0%9F%D1%8F%D1%82%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%22.jpg/640px-%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%22%D0%9F%D1%8F%D1%82%D1%8B%D0%B9_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%22.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Пятый элемент (1997)
+https://ashdi.vip/video17/1/films/pyatij_element_318/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://st.kinobase.org/storage/360x534/posters/2022/11/77905f8eb3cdd4d16251.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Райский город (2022)
+https://ashdi.vip/video17/1/films/paradise_city_2022_webdl_1080p_ukr_eng_hurtom_81735/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://static.hdrezka.ac/i/2018/9/8/s18e1d892c8f7hw93l67r.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Расправа (2018)
+https://ashdi.vip/video18/1/new4/reprisal_2018_bdrip_1080p_ukr_eng_hurtom_10127/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64723e0dc7edf681455925.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Рок на Востоке (2015)
+https://ashdi.vip/video17/1/new3/rock_the_kasbah_2015_bdripavc_ukr_hurtom_40280/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRov9l9I-enedxFCeOOGxrwhZsdmDo1FSduAg&s" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Рэд (2010)
+https://ashdi.vip/video17/1/new4/red_2010_bdrip_1080p_h.265_2ukr_eng_8652/hls/BKeMlHKPjudZmhH2Dg==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/6480e661e87e0124320208.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Рэд 2 (2013)
+https://ashdi.vip/video17/1/new4/red_2_2013_bdrip_1080p_h.265_2ukr_eng_8653/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/12/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%C2%AB%D0%A1%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B2%D1%81%D0%BB%D0%B5%D0%BF%D1%83%D1%8E%C2%BB.jpg/197px-%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0_%C2%AB%D0%A1%D0%B2%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B2%D1%81%D0%BB%D0%B5%D0%BF%D1%83%D1%8E%C2%BB.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Свидание вслепую (1987)
+https://ashdi.vip/video17/1/films/blind_date_1987_bdrip_1080p_127576/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uakino.me/uploads/mini/poster/3d/c79c1dade43b93c9bfb87d2efdf891.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Сиротский Бруклин (2019)
+https://ashdi.vip/video18/1/new4/motherless_brooklyn_2019_bdrip_1080p_ukr_eng_video_hurtom_6816/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64afb5d110233202729342.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Слезы солнца (2003)
+https://ashdi.vip/video17/1/new2/tears.of.the.sun.2003.bdrip.1080p.ukr.eng_14239/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/c/c1/%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D1%80_%D0%BA_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%9C%D1%8B%D1%81%D0%BB%D0%B8_%D0%BE_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B8%C2%BB.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Смертельные мысли (1991)
+https://ashdi.vip/video17/1/new3/mortal_thoughts_1991_webdl_1080p_40293/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/657061f6bb03a820225659.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Смерть ей к лицу (1992)
+https://ashdi.vip/video17/1/new/death_becomes_her_1992_bdrip_1080p_h.265_2xukr_eng_hurtom_15982/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/655616cd13fa8145140264.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Сніданок чемпіонів (1999)
+https://ashdi.vip/video17/1/new3/breakfast_of_champions_1999_ukr.k1_eng_ac3_5.1_dvdrip_hurtom_by_urij546724_40084/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/65eae3e9ce7af778793375.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Спасение (2015)
+https://ashdi.vip/video17/1/films/extraction_2015_bdrip_1080p_ukr_eng_hurtom_120893/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/7/7c/Split_poster.jpg/211px-Split_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Сплит (2017)
+https://ashdi.vip/video17/2/films/splt_601/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://kinozal.tv/i/poster/9/2/1008192.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Средь бела дня (2012)
+https://ashdi.vip/video17/1/new3/the_cold_light_of_day_2012_bdrip_1080p_ukr.enghurtom_40245/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/6426f95303613859823029.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Стекло (2019)
+https://ashdi.vip/video17/2/films/sklo_593/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/6490b65ba3a30762085273.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Суррогаты (2009)
+https://ashdi.vip/video17/1/new3/surrogates_2009_ukr_engsub_ukr_eng_bdrip1080p_hurtom_14156/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/65718eeae3fad891304125.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Счастливое число Слевина (2006)
+https://ashdi.vip/video17/1/new3/lucky_number_slevin_2006_webdl_1080p_open_matte_14059/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/8/87/Deadlock_%28film%2C_2021%29.jpg/202px-Deadlock_%28film%2C_2021%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Тупик (2021)
+https://o6.anwap.be/ohls/87fhco89gggTNIoKtn356w/1745096178/Deadlock-32442_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/87/Corrective_Measures_%28film%2C_2022%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Тюрьма суперзлодеев (2022)
+https://ashdi.vip/video17/1/films/corrective_measures_2022_bdrip_1080p_ukr_eng_hurtom_93992/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/12/Look_Who%27s_Talking_DVD_cover.jpg/217px-Look_Who%27s_Talking_DVD_cover.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Уж кто бы говорил (1989)
+https://ashdi.vip/video17/2/films/look_whos_talking_1989_bdremux_1080p_136482/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/653e3b791fb2a980994532.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Фортуна Вегаса (2012)
+https://ashdi.vip/video17/1/films/lay.the.favorite.2012.bdrip.1080p.x264.ukr.eng.sub.ukr.eng_70880/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/65/655b5bbe32efb275578266.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Цвет ночи (1994)
+https://ashdi.vip/video17/1/new4/color_of_night_1994_bdremux_1080p_ukreng__sub_eng_hurtom_11086/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/66/66ed4646cafa7027199412.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Ценный груз (2016)
+https://ashdi.vip/video17/1/new3/precious_cargo_2016_bdrip_1080p_ukreng_sub_enghurtom_14746/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/4/4e/Four_Rooms_cover.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Четыре комнаты (1995)
+https://ashdi.vip/video17/1/new/four_rooms_1995_bdrip_1080p_5xukrenghurtom_16042/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/64c92208de968474204345.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Шакал (1998)
+https://ashdi.vip/video17/1/new/the_jackal.1997.x264.bdrip.1080p_ukr_eng_sub_ukreng_16096/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/64/6433e6e9541d2370632040.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Шестое чувство (2000)
+https://ashdi.vip/video17/1/new4/the_sixth_sense_1999_ukr_eng._sub__ukr_eng_bdrip_1080p_hurtom_4200/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брюс Уиллис" tvg-logo="https://uaserial.top/images/serials/66/665ee1c1113ad595372539.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Я все ще тут (2010)
+https://ashdi.vip/video18/1/films/im_still_here_2010_bdrip_720p_ukr_eng_hurtom_129284/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://kinozal.tv/i/poster/9/9/1892299.jpg" $ExtFilter="StarGold",Аллея кошмаров (2021)
+https://o6.anwap.be/ohls/s5FFWWcAVBPD5DKNLUAbgQ/1745648926/Alleya_koshmarov-32684_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://kinozal.tv/i/poster/2/2/1358722.jpg" $ExtFilter="StarGold",Алоха (2015)
+https://o2.anwap.be/ohls/2nsZwwDE1iPJm2SoMgF7tQ/1748590037/Aloha-13718_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/33/American_Hustle.jpg" $ExtFilter="StarGold",Афера по-американски (2014)
+https://o2.anwap.be/ohls/W44suVbuqHt6U4G_qsSVYw/1745649359/Afera_po-amerikanski-9964_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/a/a5/Yes_Man.jpg" $ExtFilter="StarGold",Всегда говори «ДА» (2009)
+https://o1.anwap.be/ohls/SGiiTib3E5lbECNo2_excw/1745649380/Vsegda_govori_DA-2195_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/1/1a/All_About_Steve.jpg" $ExtFilter="StarGold",Всё о Стиве (2009)
+https://o8.anwap.be/ohls/CFI3AKMB1Ys_U15n2rFmEw/1745648698/Vsyo_o_Stive-40084_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/03/Case_thirty_nine_poster.jpg" $ExtFilter="StarGold",Дело 39 (2007)
+https://o2.anwap.be/ohls/GH2mypFGmcsVzXp8a-w4qQ/1745649063/Delo_39-7915_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/a/a1/%D0%94%D0%B5%D0%BD%D1%8C_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%D0%B0_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_2010%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",День святого валентина (2010)
+https://o1.anwap.be/ohls/2imfpN32I5rZg9BRRGUxbw/1745649513/Denq_Svyatogo_Valentina-6443_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e7/Joy_poster.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Джой (2016)
+https://o2.anwap.be/ohls/l8jNAqaDIFNdrivuc0E8Sw/1745649683/Dzhoj-14687_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://static.hdrezka.ac/i/2022/2/13/m62d54b0bb5acsb64l80y.png" $ExtFilter="StarGold",Звезда родилась (2018)
+https://o3.anwap.be/ohls/kr_QInLTE3GbtHnV9FulLw/1745648644/Zvezda_rodilasq-20616_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/82/10_Cloverfield_Lane.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Кловерфилд 10 (2016)
+https://o2.anwap.be/ohls/M86fCXhfTZDLfSKcnUD9yA/1745649658/Kloverfild_10-15193_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uakino.me/uploads/posts/2022-08/1660965514_11.jpg" $ExtFilter="StarGold",Команда-А (2010)
+https://o1.anwap.be/ohls/bbbNnlLxgOjukX_eBeDfXw/1745649298/Komanda_A-1830_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/67/6716aa108984c813575852.webp" $ExtFilter="StarGold",Кохання та інші неприємності (2006)
+https://ashdi.vip/video24/1/new/failure_to_launch_2006_bdremux_2ukreng_sub_multi_hurtom_16617/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserials.pro/posters/6922.webp" $ExtFilter="StarGold",Локрична піца (2021)
+https://ashdi.vip/video28/1/films/licorice_pizza_2021_bdrip_x264_1080p_ac3_ukr_dvo_sub_83551/hls/AamXiHaGjuRfnxH9Aw==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e7/Hangover_2.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мальчишник 2: Из Вегаса в Бангкок (2011)
+https://o1.anwap.be/ohls/PxN40I3UaVLfOCc3T9dnYw/1745649592/Malqchishnik_2_Iz_Vegasa_v_Bangkok-74_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://ru-images.kinorium.com/movie/1080/430246.jpg?1679613432" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мальчишник в Вегасе (2009)
+https://o1.anwap.be/ohls/SoHnSu2HG3-08Ni5FO-RLw/1745649558/Malqchishnik_v_Vegase-1588_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/3/33/The_Hangover_Part_III.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мальчишник: Часть III (2013)
+https://o1.anwap.be/ohls/kfhLUbGlYr73MWurl2tOFQ/1745649441/Malqchishnik_CHastq_III-8473_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uakino.me/uploads/posts/2023-12/1703087516_1703086046_s36qatuxo9ham68pxdetkrat3uy.jpg" $ExtFilter="StarGold",Маэстро (2023)
+https://o8.anwap.be/ohls/mOoms-LiMtREaPCleUENKQ/1745648610/Mayestro-40067_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/d/d7/Silver_Linings_Playbook.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Мой парень псих (2012)
+https://o2.anwap.be/ohls/YrXcqj9ceN24RROv5AEwrg/1745649542/Moj_parenq__psih-7382_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/67/676297866dfd3293212382.webp" $ExtFilter="StarGold",Моє маленьке око (2002)
+https://ashdi.vip/video24/1/films/my_little_eye_2002_ukreng_dvdrip_hurtom_by_imonko_155895/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserials.pro/posters/2482.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Місце під соснами (2012)
+https://ashdi.vip/video28/1/films/the_place_beyond_the_pines_2012_us_transfer_bdrip_1080p_h.265_2xukr_eng_hurtom_55716/hls/AamXiHaGjuRfnxH9Aw==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/85/%D0%9D%D0%B0%D1%80%D0%BA%D0%BE%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80.jpg" $ExtFilter="StarGold",Наркокурьер (2018)
+https://o3.anwap.be/ohls/nvDIi5cn9itA-cZGG_griA/1745648975/Narkokurqer-21321_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/0/05/Wedding-Crashers-2005.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Незваные гости (2005)
+https://o8.anwap.be/ohls/TFiI8zCHFPLKrqpcLHXBVg/1745648667/Nezvanyee_gosti-7861_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/65/658558057cad6296461960.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Нью-Йорк, я кохаю тебе (2008)
+https://ashdi.vip/video24/1/films/new_york_i_love_you_2009_bdrip_1080p_133073/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/65/655638049dc23073101870.webp" $ExtFilter="StarGold",Обещать – не значит жениться (2009)
+https://o2.anwap.be/ohls/TpYiaPy8nY7FSjG25Ytsiw/1745649486/Obewatq__ne_znachit_zhenitqsya-7787_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e3/Limitless.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Области тьмы (2011)
+https://o8.anwap.be/ohls/QFCscu6ISfdf8R8fforweg/1705102336/Oblasti_tqmy-315_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/e/e3/Limitless.jpg" $ExtFilter="StarGold",Области тьмы (2011)
+https://o8.anwap.be/ohls/QFCscu6ISfdf8R8fforweg/1705102336/Oblasti_tqmy-315_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/65/658d36717fd55149743818.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Останній ковбой (2002)
+https://ashdi.vip/video24/1/films/the_last_cowboy_2003_hdtvrip_1080p_112926/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmodEQrzYj0dZYtVzgfew7z2CogW9sEde-cg&s" $ExtFilter="StarGold",Пастырь: Битва за души (2008)
+https://o1.anwap.be/ohls/eoK6mQpmt7vIExfJ0_07vQ/1745649400/Pastyrq_Bitva_za_dushi-9308_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/9/90/Midnight_meat_train.jpg/203px-Midnight_meat_train.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Полуночный экспресс (2008)
+https://o7.anwap.be/ohls/QodoNgJXzmwAdsQebiQ14Q/1745648819/Polunochnyj_yekspress_Rezhisserskaya_versiya-246_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserial.top/images/serials/64/6494a9c249ef2449539240.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Рокер / Голий барабанщик (2008)
+https://ashdi.vip/video24/1/films/the_rocker_2008_ukreng_sub.eng_bdrip_720p_hurtom__hdclub_58713/hls/AamXiHaGjuRfnxH8BQ==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserials.pro/posters/4498.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Серена (2014)
+https://o1.anwap.be/ohls/xPUJmLNjxPoEKPgPLVg6ow/1745649233/Serena-11988_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserials.pro/posters/3228.webp" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Слова (2012)
+https://o1.anwap.be/ohls/nGEr9MESns1NQA1pSM5lTg/1745649617/Slova-7213_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uakino.me/uploads/post/American%20Sniper/4TcpcSnIP0DdC91gzaVN8n1kq0a.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Снайпер (2014)
+https://o2.anwap.be/ohls/DHQtFCELfkLhvE_exXtn_w/1745649209/Snajper-12635_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://kinozal.tv/i/poster/1/7/1274317.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Стражи Галактики (2014)
+https://o1.anwap.be/ohls/TVWl5C6j6X3jfl-BwG7kvw/1745649324/Strazhi_Galaktiki-11278_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://kinozal.tv/i/poster/3/4/1557334.jpg" $ExtFilter="StarGold",Стражи Галактики 2 (2017)
+https://o2.anwap.be/ohls/wwTXsg3lxmFC12Txna_XRA/1745649019/Strazhi_Galaktiki._CHastqnbsp2-17121_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4o9U2jM9wUOajEFNL1sMVrc6cp66lT92zCg&s" $ExtFilter="StarGold",Стражи Галактики 3 (2023)
+https://o8.anwap.be/ohls/v9IOrbG9GO5lIeiHuJRn2w/1745648761/Strazhi_Galaktiki._CHastq_3-38297_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/f/f9/The_Guardians_of_the_Galaxy_Holiday_Special.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Стражи Галактики: Праздничный спецвыпуск (2022)
+https://o3.anwap.be/ohls/zS0RewLAFQj1llijI5a36g/1745648866/Strazhi_Galaktiki_Prazdnichnyj_specvypusk-36238_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAScocnm89dufno30lv1qukkzrygnKFN3Gsw&s" $ExtFilter="StarGold",Хватай и беги (1986)
+https://o1.anwap.be/ohls/VtmA0njHYz2FZqJ_pBrSzw/1745649417/Hvataj_i_begi-7249_(anwap.org).m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://uaserials.pro/posters/2406.webp" $ExtFilter="StarGold",Хлопці зі стволами (2016)
+https://ashdi.vip/video28/2/new4/war_dogs_2016_bdrip_1080p_ukr_eng_hurtom_8136/hls/AamXiHaGjuRfnxH9Aw==/index.m3u8
+#EXTINF:-1 group-title="Брэдли Купер" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/4/42/Burnt_%28film%29.jpg" tvg-id="simpleTVFakeEpgId" $ExtFilter="StarGold",Шеф Адам Джонс (2015)
+https://o1.anwap.be/ohls/IAUkm14rlQr8dnmhs3EgBw/1745649719/SHef_Adam_Dzhons-14432_(anwap.org).m3u8
