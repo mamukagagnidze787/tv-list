@@ -1,8 +1,4 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 group-title="GEORGIA", TVPirveli.ge@SD",ტვ.პირველი
-http://nue01-edge01.itdc.ge/pirvelitv/mpegts
-#EXTINF:-1 group-title="GEORGIA", 1ტვ
-http://nue01-edge01.itdc.ge/gpb/mpegts
 #EXTINF:-1 group-title="GEORGIA", 2ტვ
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 group-title="GEORGIA", აფსუა.ტვ
@@ -11,8 +7,6 @@ https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?
 https://tv.nucast.tv/lb/ge/bmg/index.m3u8
 #EXTINF:-1 group-title="GEORGIA", ImediTV.ge@SD",იმედი
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
-#EXTINF:-1 group-title="GEORGIA",Rustavi2.ge@SD",რუსთავი 2
-http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 #EXTINF:-1 group-title="GEORGIA",SetantaSportsPlusGeorgia.ge@SD",სეტანტა
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 group-title="GEORGIA","SetantaSports3.ge@SD",Setanta Sports 3 
@@ -25,8 +19,6 @@ https://stream.sstv.ge/live/sstv/playlist.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 group-title="GEORGIA",RioniTV.ge@SD",Rioni TV
 https://video.rionitv.com/hls/live/rioni.m3u8
-#EXTINF:-1 group-title="GEORGIA",euronewsgeorgia
-http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
 #EXTINF:-1 group-title="GEORGIA",palitratv
 https://live.palitranews.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 catchup-days="14" catchup-type="flussonic" tvg-id="Первый HD" group-title="Федеральные" tvg-logo="http://logo.vivamax.pro/logo/pervikanal.png",Первый канал
