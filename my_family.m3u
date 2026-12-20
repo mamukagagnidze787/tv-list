@@ -3,10 +3,4 @@
 https://www.dropbox.com/scl/fi/6vegp4p0cyhy08gopwpj0/.mp4?rlkey=uueidauf5gswpj58w9ccs0ewu&st=0tox5dy4&dl=1
 #EXTINF:-1 group-title="ვიდეო",ჩვენები 2
 https://www.dropbox.com/scl/fi/gqt18b8f4rks1zmdgl3yd/kinomaker.mp4?rlkey=u50qagq4dyh712ykbuyqjupsq&st=tc2nayib&dl=1
-#EXTM3U x-tvg-url="http://example.com/epg.xml"
-#EXTINF:-1 tvg-id="Rustavi2.ge" tvg-name="Rustavi 2" tvg-logo="https://raw.githubusercontent.com/შენი_იუზერი/შენი_რეპოზიტორი/main/5269819219451531938.png" group-title="Qartuli Archebi;ქართული", Rustavi 2
-http://streaming.example.com/rustavi2/live.m3u8
-#EXTINF:-1 tvg-id="Imedi.ge" tvg-name="Imedi TV" tvg-logo="https://raw.githubusercontent.com/შენი_იუზერი/შენი_რეპოზიტორი/main/5269819219451531938.png" group-title="Qartuli Archebi;ქართული", Imedi TV
-http://streaming.example.com/imedi/live.m3u8
-#EXTINF:-1 tvg-id="1TV.ge" tvg-name="Pirveli Arkhi" tvg-logo="https://raw.githubusercontent.com/შენი_იუზერი/შენი_რეპოზიტორი/main/5269819219451531938.png" group-title="Qartuli Archebi;ქართული", პირველი არხი (1TV)
-http://streaming.example.com/1tv/live.m3u8
+
